@@ -10,8 +10,9 @@ https://youtu.be/8eb8nuVkMrE
 | 3d | 2026-11-01 | 322 | 4 | 1 | 47.46 | 0 | Shorts feed 90%, Search 7% |
 | 7d | 2026-11-05 | 323 | 4 | 1 | 71.69 | 0 | Shorts feed 96%, Search 3% |
 | 14d | 2026-11-12 | 329 | 4 | 1 | 70.76 | 0 | Shorts feed 94%, Search 5% |
+| 30d | 2026-11-28 | 331 | 4 | 1 | 71.36 | 0 | Shorts feed 93%, Search 5% |
 
-## Diagnosis at 14d
+## Diagnosis at 30d
 
 - **HEALTHY** (low) — No problem pattern detected with available data.
 
@@ -26,4 +27,4 @@ https://youtu.be/8eb8nuVkMrE
 - Visual type: REAL ARCHIVAL IMAGE
 - This is an observed alignment, not proof that the sentence or visual caused the drop.
 
-Views gained between 7d and 14d: 6.
+Views gained between 14d and 30d: 2.
