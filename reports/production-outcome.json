@@ -1,27 +1,25 @@
 {
-  "at": "2026-11-29T15:28:30.067Z",
-  "runId": "46278071731",
+  "at": "2026-11-29T15:48:39.051Z",
+  "runId": "46280109289",
   "rows": [
     {
       "channel": "failure-reconstructed",
-      "outcome": "UPLOADED",
-      "category": "SCHEDULED",
-      "scheduled": true,
-      "publication": "SCHEDULED",
-      "publishAt": "2026-11-29T18:00:00.000Z",
-      "reason": "premium FR-fern-hollow-bridge-2022 FjZmNkYO3RU",
-      "slug": "fern-hollow-bridge-2022",
+      "outcome": "NOT_DUE",
+      "category": "NOT_DUE",
+      "scheduled": false,
+      "publication": "NOT_SCHEDULED",
+      "publishAt": null,
+      "reason": "today's Short already exists (fern-hollow-bridge-2022)",
+      "slug": null,
       "videoId": null,
-      "targetDay": "2026-11-29",
+      "targetDay": null,
       "trigger": {
         "event": "schedule",
         "correlationId": null
       },
       "stages": {
         "RESEARCH": {
-          "status": "done",
-          "detail": "FR-fern-hollow-bridge-2022",
-          "at": "2026-11-29T15:26:21.097Z"
+          "status": "not-reached"
         },
         "SCRIPT": {
           "status": "not-reached"
@@ -33,29 +31,19 @@
           "status": "not-reached"
         },
         "RENDER": {
-          "status": "done",
-          "detail": "premium final",
-          "at": "2026-11-29T15:26:21.098Z"
+          "status": "not-reached"
         },
         "QA": {
-          "status": "done",
-          "detail": "objective PASS, publish gate PUBLISH_APPROVED",
-          "at": "2026-11-29T15:26:21.098Z"
+          "status": "not-reached"
         },
         "UPLOAD": {
-          "status": "done",
-          "detail": "FjZmNkYO3RU",
-          "at": "2026-11-29T15:26:21.099Z"
+          "status": "not-reached"
         },
         "SCHEDULE": {
-          "status": "done",
-          "detail": "2026-11-29T18:00:00.000Z",
-          "at": "2026-11-29T15:26:21.099Z"
+          "status": "not-reached"
         },
         "PUBLISH": {
-          "status": "scheduled",
-          "detail": "YouTube makes it public at 2026-11-29T18:00:00.000Z",
-          "at": "2026-11-29T15:26:21.100Z"
+          "status": "not-reached"
         }
       }
     },
