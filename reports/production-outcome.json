@@ -1,25 +1,27 @@
 {
-  "at": "2026-11-29T13:11:49.081Z",
-  "runId": "46265621829",
+  "at": "2026-11-29T15:28:30.067Z",
+  "runId": "46278071731",
   "rows": [
     {
       "channel": "failure-reconstructed",
-      "outcome": "BLOCKED",
-      "category": "QUALITY_REJECTED",
-      "scheduled": false,
-      "publication": "NOT_SCHEDULED",
-      "publishAt": null,
-      "reason": "premium publication refused (see the premium publish log); nothing uploaded, legacy renderer not used",
-      "slug": null,
+      "outcome": "UPLOADED",
+      "category": "SCHEDULED",
+      "scheduled": true,
+      "publication": "SCHEDULED",
+      "publishAt": "2026-11-29T18:00:00.000Z",
+      "reason": "premium FR-fern-hollow-bridge-2022 FjZmNkYO3RU",
+      "slug": "fern-hollow-bridge-2022",
       "videoId": null,
       "targetDay": "2026-11-29",
       "trigger": {
-        "event": "repository_dispatch",
-        "correlationId": "production-2-20261129T130528Z-cb4d36d6"
+        "event": "schedule",
+        "correlationId": null
       },
       "stages": {
         "RESEARCH": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "FR-fern-hollow-bridge-2022",
+          "at": "2026-11-29T15:26:21.097Z"
         },
         "SCRIPT": {
           "status": "not-reached"
@@ -31,19 +33,29 @@
           "status": "not-reached"
         },
         "RENDER": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "premium final",
+          "at": "2026-11-29T15:26:21.098Z"
         },
         "QA": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "objective PASS, publish gate PUBLISH_APPROVED",
+          "at": "2026-11-29T15:26:21.098Z"
         },
         "UPLOAD": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "FjZmNkYO3RU",
+          "at": "2026-11-29T15:26:21.099Z"
         },
         "SCHEDULE": {
-          "status": "not-reached"
+          "status": "done",
+          "detail": "2026-11-29T18:00:00.000Z",
+          "at": "2026-11-29T15:26:21.099Z"
         },
         "PUBLISH": {
-          "status": "not-reached"
+          "status": "scheduled",
+          "detail": "YouTube makes it public at 2026-11-29T18:00:00.000Z",
+          "at": "2026-11-29T15:26:21.100Z"
         }
       }
     },
@@ -59,8 +71,8 @@
       "videoId": null,
       "targetDay": "2026-11-29",
       "trigger": {
-        "event": "repository_dispatch",
-        "correlationId": "production-2-20261129T130528Z-cb4d36d6"
+        "event": "schedule",
+        "correlationId": null
       },
       "stages": {
         "RESEARCH": {

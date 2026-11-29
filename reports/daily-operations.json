@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-11-29T13:11:48.923Z",
+  "generatedAt": "2026-11-29T15:28:29.938Z",
   "date": "2026-11-29",
   "channels": [
     {
       "channel": "failure-reconstructed",
       "name": "Failure Reconstructed",
       "date": "2026-11-29",
-      "todayTopic": null,
-      "shortStatus": "due-not-produced",
+      "todayTopic": "fern-hollow-bridge-2022",
+      "shortStatus": "scheduled",
       "longStatus": "due-not-produced",
       "qualityScore": null,
-      "qualityGate": null,
-      "youtubeStatus": "not-uploaded",
-      "publishTime": null,
-      "videoId": null,
+      "qualityGate": "PUBLISH",
+      "youtubeStatus": "scheduled",
+      "publishTime": "2026-11-29T18:00:00.000Z",
+      "videoId": "FjZmNkYO3RU",
       "analyticsHealth": "measured",
-      "schedulerHealth": "pending-before-deadline",
-      "backlog": 339,
+      "schedulerHealth": "healthy",
+      "backlog": 338,
       "errors": 20,
       "inventory": {
         "channel": "failure-reconstructed",
         "channelName": "Failure Reconstructed",
-        "calculatedAt": "2026-11-29T13:11:48.958Z",
+        "calculatedAt": "2026-11-29T15:28:29.967Z",
         "qualifiedTopics": 388,
         "validatedCandidates": 0,
         "researchBacklog": 0,
-        "readyShorts": 339,
-        "readyLongForm": 337,
-        "daysOfInventory": 339,
+        "readyShorts": 338,
+        "readyLongForm": 336,
+        "daysOfInventory": 338,
         "monthsOfInventory": 11.1,
         "categoryDistribution": {
           "software-and-control-failures": 20,
@@ -852,10 +852,12 @@
           "errors": []
         },
         "ops24h": {
-          "analytics.load": 1
+          "analytics.load": 1,
+          "publish.success": 1,
+          "publish.scheduled_verified": 1
         },
         "quota": {
-          "usedToday": 7,
+          "usedToday": 1619,
           "budget": 9800,
           "project": "1012165386949"
         },
@@ -864,7 +866,7 @@
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 32,
-          "subscribersAt": "2026-11-29T13:11:21.161Z",
+          "subscribersAt": "2026-11-29T15:28:16.561Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {
@@ -881,15 +883,15 @@
       },
       "tiktok": {
         "mode": "SEND_TO_USER_INBOX",
-        "todayStatus": "NO_TODAY_VIDEO",
+        "todayStatus": "NOT_SENT",
         "sent": 10,
         "publicationStateAvailable": false,
-        "backlog": 38,
+        "backlog": 39,
         "failures": 0
       },
       "stateCounts": {
         "generated": 31,
-        "published": 49,
+        "published": 50,
         "failed": 1
       }
     },
@@ -912,7 +914,7 @@
       "inventory": {
         "channel": "impossible-brief",
         "channelName": "ImpossibleBrief",
-        "calculatedAt": "2026-11-29T13:11:49.028Z",
+        "calculatedAt": "2026-11-29T15:28:30.023Z",
         "qualifiedTopics": 500,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -1011,7 +1013,7 @@
           "analytics.load": 1
         },
         "quota": {
-          "usedToday": 7,
+          "usedToday": 13,
           "budget": 9800,
           "project": "684098966511"
         },
@@ -1020,7 +1022,7 @@
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 14,
-          "subscribersAt": "2026-11-29T13:11:39.269Z",
+          "subscribersAt": "2026-11-29T15:28:26.088Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {

@@ -2,50 +2,6 @@
   "channel": "failure-reconstructed",
   "runs": [
     {
-      "runId": "46042565040",
-      "attempt": "1",
-      "startedAt": "2026-11-27T17:33:20.797Z",
-      "publish": true,
-      "trigger": {
-        "event": "schedule",
-        "correlationId": null
-      },
-      "targetDay": null,
-      "slug": null,
-      "outcome": "NOT_DUE",
-      "reason": "production window closed at 21:00 Europe/Istanbul minus 60 min",
-      "stages": {
-        "RESEARCH": {
-          "status": "not-reached"
-        },
-        "SCRIPT": {
-          "status": "not-reached"
-        },
-        "ASSETS": {
-          "status": "not-reached"
-        },
-        "NARRATION": {
-          "status": "not-reached"
-        },
-        "RENDER": {
-          "status": "not-reached"
-        },
-        "QA": {
-          "status": "not-reached"
-        },
-        "UPLOAD": {
-          "status": "not-reached"
-        },
-        "SCHEDULE": {
-          "status": "not-reached"
-        },
-        "PUBLISH": {
-          "status": "not-reached"
-        }
-      },
-      "finishedAt": "2026-11-27T17:33:20.811Z"
-    },
-    {
       "runId": "46042936311",
       "attempt": "1",
       "startedAt": "2026-11-27T17:35:55.611Z",
@@ -1338,6 +1294,62 @@
         }
       },
       "finishedAt": "2026-11-29T13:09:00.275Z"
+    },
+    {
+      "runId": "46278071731",
+      "attempt": "1",
+      "startedAt": "2026-11-29T15:23:42.641Z",
+      "publish": true,
+      "trigger": {
+        "event": "schedule",
+        "correlationId": null
+      },
+      "targetDay": "2026-11-29",
+      "slug": "fern-hollow-bridge-2022",
+      "outcome": "UPLOADED",
+      "reason": "premium FR-fern-hollow-bridge-2022 FjZmNkYO3RU",
+      "stages": {
+        "RESEARCH": {
+          "status": "done",
+          "detail": "FR-fern-hollow-bridge-2022",
+          "at": "2026-11-29T15:26:21.097Z"
+        },
+        "SCRIPT": {
+          "status": "not-reached"
+        },
+        "ASSETS": {
+          "status": "not-reached"
+        },
+        "NARRATION": {
+          "status": "not-reached"
+        },
+        "RENDER": {
+          "status": "done",
+          "detail": "premium final",
+          "at": "2026-11-29T15:26:21.098Z"
+        },
+        "QA": {
+          "status": "done",
+          "detail": "objective PASS, publish gate PUBLISH_APPROVED",
+          "at": "2026-11-29T15:26:21.098Z"
+        },
+        "UPLOAD": {
+          "status": "done",
+          "detail": "FjZmNkYO3RU",
+          "at": "2026-11-29T15:26:21.099Z"
+        },
+        "SCHEDULE": {
+          "status": "done",
+          "detail": "2026-11-29T18:00:00.000Z",
+          "at": "2026-11-29T15:26:21.099Z"
+        },
+        "PUBLISH": {
+          "status": "scheduled",
+          "detail": "YouTube makes it public at 2026-11-29T18:00:00.000Z",
+          "at": "2026-11-29T15:26:21.100Z"
+        }
+      },
+      "finishedAt": "2026-11-29T15:26:21.100Z"
     }
   ]
 }
