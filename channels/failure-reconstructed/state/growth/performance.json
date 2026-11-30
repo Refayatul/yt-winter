@@ -141,7 +141,7 @@
     "popularityBand": "unknown",
     "readiness": 95,
     "normalized": {
-      "ageHours": 1353.16,
+      "ageHours": 1359.14,
       "viewsPerHour": null,
       "recentViewVelocity": null,
       "likeRate": null,
@@ -37018,10 +37018,10 @@
       "subscribersPer1000Views": 1.51
     },
     "performance": {
-      "growthScore": 71.2,
+      "growthScore": 71.5,
       "classification": "NORMAL",
       "percentiles": {
-        "viewVelocity": 97.9,
+        "viewVelocity": 100,
         "retention": 76.1,
         "engagement": 43.8,
         "subscriberConversion": 69.6,
@@ -39447,10 +39447,10 @@
       "subscribersPer1000Views": 4.71
     },
     "performance": {
-      "growthScore": 94.8,
+      "growthScore": 95.2,
       "classification": "BREAKOUT",
       "percentiles": {
-        "viewVelocity": 95.8,
+        "viewVelocity": 97.9,
         "retention": 80.4,
         "engagement": 75,
         "subscriberConversion": 93.5,
@@ -39468,7 +39468,7 @@
       "breakout": {
         "detected": true,
         "signals": [
-          "view velocity in channel p95.8",
+          "view velocity in channel p97.9",
           "subscriber conversion in channel p93.5"
         ],
         "medianMultiple": 5.35
@@ -113848,10 +113848,10 @@
       "subscribersPer1000Views": 0
     },
     "performance": {
-      "growthScore": 34.9,
+      "growthScore": 35.1,
       "classification": "WEAK",
       "percentiles": {
-        "viewVelocity": 93.8,
+        "viewVelocity": 94.8,
         "retention": 6.5,
         "engagement": 22.9,
         "subscriberConversion": 30.4,
@@ -122316,6 +122316,111 @@
         "traffic": [],
         "retention": [],
         "analyticsStatus": "ok"
+      },
+      "6h": {
+        "collectedAt": "2026-11-30T13:08:41.584Z",
+        "metrics": {
+          "views": {
+            "value": 993,
+            "status": "DIRECTLY_MEASURED",
+            "source": "Data API"
+          },
+          "likes": {
+            "value": 0,
+            "status": "DIRECTLY_MEASURED",
+            "source": "Data API"
+          },
+          "comments": {
+            "value": 1,
+            "status": "DIRECTLY_MEASURED",
+            "source": "Data API"
+          },
+          "shares": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "subscribers_gained": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "subscribers_lost": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "net_subscribers": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "average_view_duration": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "average_percentage_viewed": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "watch_time_minutes": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "impressions": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "not exposed by YouTube APIs — export from Studio into studio-manual.json"
+          },
+          "ctr": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "not exposed by YouTube APIs — export from Studio into studio-manual.json"
+          },
+          "returning_viewers": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "not exposed per video by the public API"
+          },
+          "stayed_to_watch": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "Shorts 'Viewed vs swiped away' is Studio only — import with scripts/studio-import.js"
+          },
+          "first_30s_retention": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "engaged_views": {
+            "value": null,
+            "status": "UNAVAILABLE",
+            "reason": "analytics unavailable"
+          },
+          "subscribers_per_1000_views": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "net_subscribers_per_1000_views": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          },
+          "engagement_per_1000_views": {
+            "value": 1.01,
+            "status": "DERIVED",
+            "from": "likes+comments+shares / views"
+          },
+          "watch_hours_per_1000_views": {
+            "value": null,
+            "status": "UNAVAILABLE"
+          }
+        },
+        "traffic": [],
+        "retention": [],
+        "analyticsStatus": "ok"
       }
     },
     "videoId": "FjZmNkYO3RU",
@@ -122328,7 +122433,7 @@
     "durationSeconds": 28,
     "registeredBy": "analytics-pass",
     "metrics": {
-      "views": 991,
+      "views": 993,
       "averagePercentageViewed": null,
       "averageViewDuration": null,
       "likes": 0,
@@ -122348,11 +122453,11 @@
       "shortsFeedShare": null,
       "searchShare": null
     },
-    "latestCheckpoint": "12h",
+    "latestCheckpoint": "6h",
     "normalized": {
-      "ageHours": 12,
-      "viewsPerHour": 82.58,
-      "recentViewVelocity": 88.27,
+      "ageHours": 19.14,
+      "viewsPerHour": 51.87,
+      "recentViewVelocity": 0.28,
       "likeRate": 0,
       "commentRate": 0.00101,
       "shareRate": null,
@@ -122362,10 +122467,10 @@
       "subscribersPer1000Views": null
     },
     "performance": {
-      "growthScore": 66.1,
-      "classification": "BREAKOUT",
+      "growthScore": 56,
+      "classification": "NORMAL",
       "percentiles": {
-        "viewVelocity": 100,
+        "viewVelocity": 94.8,
         "retention": null,
         "engagement": 0,
         "subscriberConversion": null,
@@ -122383,13 +122488,7 @@
         "subscriberConversion"
       ],
       "plateau": null,
-      "breakout": {
-        "detected": true,
-        "signals": [
-          "view velocity in channel p100"
-        ],
-        "medianMultiple": 3.56
-      },
+      "breakout": null,
       "probableCauses": [],
       "caveat": "Classification is channel-relative correlation, not proof of YouTube recommendation causality."
     }
