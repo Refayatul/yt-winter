@@ -9,8 +9,9 @@ https://youtu.be/3LP2gm1cx4k
 | 1d | 2026-11-17 | 211 | 3 | 1 | — | — |  |
 | 3d | 2026-11-19 | 241 | 3 | 1 | 58.13 | 1 | Shorts feed 99%, Search 1% |
 | 7d | 2026-11-23 | 241 | 3 | 1 | 54.49 | 1 | Shorts feed 97%, Search 3% |
+| 14d | 2026-11-30 | 241 | 3 | 1 | 54.49 | 1 | Shorts feed 97%, Search 3% |
 
-## Diagnosis at 7d
+## Diagnosis at 14d
 
 - **WEAK_TOPIC_PACKAGING** (low) — Current title scores 29.3/100 in the title engine; best editorial option scores 39.6.
 
@@ -25,4 +26,4 @@ https://youtu.be/3LP2gm1cx4k
 - Visual type: REAL ARCHIVAL IMAGE
 - This is an observed alignment, not proof that the sentence or visual caused the drop.
 
-Views gained between 3d and 7d: 0.
+Views gained between 7d and 14d: 0.
