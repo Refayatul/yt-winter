@@ -1,0 +1,79 @@
+name: Upload a prepared Short (manual)
+
+# Uploads one ImpossibleBrief Short that was assembled outside the production pipeline and approved by the owner
+# (STATUS.md, POV format test). The MP4, YUKLEME.json (title, description, tags) and konu.json live on the
+# media/prepared-shorts branch under <slug>/. The video is uploaded private and scheduled by youtube-yukle.js at the
+# channel's next free 21:00 Europe/Istanbul slot. Manual only: no schedule, no other trigger sets PREPARED_SHORT_SLUG.
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: Folder on media/prepared-shorts (lowercase slug)
+        type: string
+        required: true
+      dry_run:
+        description: Show what would be uploaded, send nothing
+        type: boolean
+        default: true
+
+concurrency:
+  group: portfolio-production
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PREPARED_SHORT_SLUG: ${{ inputs.slug }}
+      IB_CLIENT_ID: ${{ secrets.IB_CLIENT_ID }}
+      IB_CLIENT_SECRET: ${{ secrets.IB_CLIENT_SECRET }}
+      IB_YT_REFRESH_TOKEN: ${{ secrets.IB_YT_REFRESH_TOKEN }}
+      IB_YT_CHANNEL_ID: ${{ vars.IB_YT_CHANNEL_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          ref: media/prepared-shorts
+          path: prepared-media
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Runtime dependencies
+        run: |
+          bash scripts/ci-apt.sh --no-install-recommends ffmpeg
+          npm ci --no-audit --no-fund
+      - name: Stage the prepared Short
+        run: |
+          if ! printf '%s' "$PREPARED_SHORT_SLUG" | grep -Eq '^[a-z0-9][a-z0-9-]{0,79}$'; then echo "::error::bad slug"; exit 1; fi
+          SRC="prepared-media/$PREPARED_SHORT_SLUG"
+          for f in "$PREPARED_SHORT_SLUG.mp4" YUKLEME.json konu.json; do test -f "$SRC/$f" || { echo "::error::missing $SRC/$f"; exit 1; }; done
+          DST="channels/impossible-brief/state/production/$PREPARED_SHORT_SLUG"
+          mkdir -p "$DST/Videos"
+          cp "$SRC/$PREPARED_SHORT_SLUG.mp4" "$DST/Videos/"
+          cp "$SRC/YUKLEME.json" "$SRC/konu.json" "$DST/"
+      - name: Upload (private, scheduled 21:00 Istanbul)
+        run: |
+          DRY=""; if [ "${{ inputs.dry_run }}" = "true" ]; then DRY="--dogrula"; fi
+          node youtube-yukle.js --channel impossible-brief "$PREPARED_SHORT_SLUG" $DRY
+      - name: Commit isolated state
+        if: ${{ !inputs.dry_run }}
+        run: |
+          rm -rf prepared-media
+          git config user.name "portfolio-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git config merge.json-union.driver "node scripts/git-json-merge.js %O %A %B"
+          git add icerik channels analytics reports || true
+          if git diff --cached --quiet; then echo "No state changes."; exit 0; fi
+          git commit -m "chore: prepared Short upload state"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash origin main && git push && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
