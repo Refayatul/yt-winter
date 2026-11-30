@@ -3,7 +3,7 @@
   "channel": "failure-reconstructed",
   "channelName": "Failure Reconstructed",
   "contentType": "long",
-  "createdAt": "2026-11-23T07:07:25.870Z",
+  "createdAt": "2026-11-30T07:09:22.754Z",
   "topic": {
     "id": "challenger-1986",
     "slug": "challenger-1986",
@@ -60,7 +60,7 @@
       "ShortsEvidence": {
         "value": 79,
         "basis": "measured",
-        "note": "best cluster Short 1742 views vs channel median 278; best subscriber conversion 0.0023; best growth score 78.8 — MODE B: Short proved demand"
+        "note": "best cluster Short 1742 views vs channel median 271; best subscriber conversion 0.0023; best growth score 80.6 — MODE B: Short proved demand"
       },
       "SeriesPotential": {
         "value": 95,
@@ -113,7 +113,7 @@
     "gaps": [
       "2 source(s); long-form needs ≥ 3"
     ],
-    "reuseCount": 8
+    "reuseCount": 9
   },
   "outline": {
     "structure": [
@@ -1568,38 +1568,6 @@
         "ungrammatical": false
       },
       {
-        "title": "The Hidden Weakness Inside Challenger",
-        "source": "hidden-weakness",
-        "pattern": "statement",
-        "scores": {
-          "clarity": 96,
-          "curiosity": 76,
-          "specificity": 71,
-          "truthfulness": 100,
-          "searchIntent": 75,
-          "channelIdentity": 50,
-          "ctrPotential": 79,
-          "novelty": 77,
-          "evergreenPotential": 85,
-          "consequence": 42,
-          "compactness": 100,
-          "recognizability": 98,
-          "nonRedundancy": 77,
-          "factualIntegrity": 100,
-          "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 70
-        },
-        "total": 81,
-        "patternPenalty": 4,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 77,
-        "unsupportedWords": [],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
         "title": "Challenger: Every Link in the Failure Chain",
         "source": "every-link",
         "pattern": "label-colon",
@@ -1832,6 +1800,70 @@
         "ungrammatical": false
       },
       {
+        "title": "The Failure Chain That Destroyed Challenger",
+        "source": "failure-chain",
+        "pattern": "the-x-that",
+        "scores": {
+          "clarity": 100,
+          "curiosity": 40,
+          "specificity": 77,
+          "truthfulness": 100,
+          "searchIntent": 75,
+          "channelIdentity": 74,
+          "ctrPotential": 63,
+          "novelty": 73,
+          "evergreenPotential": 85,
+          "consequence": 80,
+          "compactness": 100,
+          "recognizability": 98,
+          "nonRedundancy": 73,
+          "factualIntegrity": 100,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 70
+        },
+        "total": 78,
+        "patternPenalty": 4,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 74,
+        "unsupportedWords": [],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
+        "title": "The Hidden Weakness Inside Challenger",
+        "source": "hidden-weakness",
+        "pattern": "statement",
+        "scores": {
+          "clarity": 96,
+          "curiosity": 76,
+          "specificity": 71,
+          "truthfulness": 100,
+          "searchIntent": 75,
+          "channelIdentity": 50,
+          "ctrPotential": 79,
+          "novelty": 77,
+          "evergreenPotential": 85,
+          "consequence": 42,
+          "compactness": 100,
+          "recognizability": 98,
+          "nonRedundancy": 77,
+          "factualIntegrity": 100,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 70
+        },
+        "total": 81,
+        "patternPenalty": 7,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 74,
+        "unsupportedWords": [],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
         "title": "Challenger — A Forensic Engineering Documentary",
         "source": "documentary",
         "pattern": "two-beat",
@@ -1866,6 +1898,38 @@
         "ungrammatical": false
       },
       {
+        "title": "The Rubber Ring That Destroyed Challenger",
+        "source": "editorial",
+        "pattern": "the-x-that",
+        "scores": {
+          "clarity": 100,
+          "curiosity": 40,
+          "specificity": 77,
+          "truthfulness": 100,
+          "searchIntent": 75,
+          "channelIdentity": 60,
+          "ctrPotential": 63,
+          "novelty": 89,
+          "evergreenPotential": 85,
+          "consequence": 80,
+          "compactness": 100,
+          "recognizability": 98,
+          "nonRedundancy": 89,
+          "factualIntegrity": 100,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 70
+        },
+        "total": 77,
+        "patternPenalty": 4,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 73,
+        "unsupportedWords": [],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
         "title": "The Engineering Mistakes Behind Challenger",
         "source": "engineering-mistakes",
         "pattern": "statement",
@@ -1888,10 +1952,10 @@
           "patternFreshness": 70
         },
         "total": 77,
-        "patternPenalty": 4,
+        "patternPenalty": 7,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 73,
+        "adjustedTotal": 70,
         "unsupportedWords": [
           "mistakes"
         ],
@@ -1922,77 +1986,13 @@
           "patternFreshness": 70
         },
         "total": 76,
-        "patternPenalty": 4,
+        "patternPenalty": 7,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 72,
+        "adjustedTotal": 69,
         "unsupportedWords": [
           "disaster"
         ],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
-        "title": "The Failure Chain That Destroyed Challenger",
-        "source": "failure-chain",
-        "pattern": "the-x-that",
-        "scores": {
-          "clarity": 100,
-          "curiosity": 40,
-          "specificity": 77,
-          "truthfulness": 100,
-          "searchIntent": 75,
-          "channelIdentity": 74,
-          "ctrPotential": 63,
-          "novelty": 73,
-          "evergreenPotential": 85,
-          "consequence": 80,
-          "compactness": 100,
-          "recognizability": 98,
-          "nonRedundancy": 73,
-          "factualIntegrity": 100,
-          "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 70
-        },
-        "total": 78,
-        "patternPenalty": 7,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 71,
-        "unsupportedWords": [],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
-        "title": "The Rubber Ring That Destroyed Challenger",
-        "source": "editorial",
-        "pattern": "the-x-that",
-        "scores": {
-          "clarity": 100,
-          "curiosity": 40,
-          "specificity": 77,
-          "truthfulness": 100,
-          "searchIntent": 75,
-          "channelIdentity": 60,
-          "ctrPotential": 63,
-          "novelty": 89,
-          "evergreenPotential": 85,
-          "consequence": 80,
-          "compactness": 100,
-          "recognizability": 98,
-          "nonRedundancy": 89,
-          "factualIntegrity": 100,
-          "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 70
-        },
-        "total": 77,
-        "patternPenalty": 7,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 70,
-        "unsupportedWords": [],
         "misleading": false,
         "grammar": [],
         "ungrammatical": false

@@ -444,6 +444,55 @@
       "selected": null,
       "reason": "no candidate passed the long-form quality gate; cadence does not override quality",
       "finishedAt": "2026-11-23T07:07:36.913Z"
+    },
+    {
+      "cycleId": "2026-W49",
+      "channel": "behind-the-ordinary",
+      "startedAt": "2026-11-30T07:09:24.534Z",
+      "status": "QUALITY_BLOCKED",
+      "evaluated": [
+        {
+          "slug": "why-the-bluetooth-logo-looks-like-that",
+          "mode": "A_LONG_FIRST",
+          "LongFormPotentialScore": 71,
+          "bucket": "B",
+          "decision": "BLOCK",
+          "score": 81,
+          "hardFails": [
+            "INSUFFICIENT_DEPTH: evidence supports ~2.6 min; target 8–12 min — not padded"
+          ],
+          "generationStatus": "COMPLETE"
+        },
+        {
+          "slug": "microwave-doors-what-explains-metal-mesh",
+          "mode": "A_LONG_FIRST",
+          "LongFormPotentialScore": 70,
+          "bucket": "B",
+          "decision": "BLOCK",
+          "score": 83,
+          "hardFails": [
+            "INSUFFICIENT_DEPTH: evidence supports ~1.9 min; target 8–12 min — not padded",
+            "LLM generation failed safely (REQUEST_TOO_LARGE); deterministic evidence draft retained"
+          ],
+          "generationStatus": "FAILED"
+        },
+        {
+          "slug": "why-jeans-have-a-tiny-pocket",
+          "mode": "A_LONG_FIRST",
+          "LongFormPotentialScore": 67,
+          "bucket": "B",
+          "decision": "BLOCK",
+          "score": 85,
+          "hardFails": [
+            "INSUFFICIENT_DEPTH: evidence supports ~2.7 min; target 8–12 min — not padded",
+            "LLM generation failed safely (REQUEST_TOO_LARGE); deterministic evidence draft retained"
+          ],
+          "generationStatus": "FAILED"
+        }
+      ],
+      "selected": null,
+      "reason": "no candidate passed the long-form quality gate; cadence does not override quality",
+      "finishedAt": "2026-11-30T07:09:24.957Z"
     }
   ]
 }

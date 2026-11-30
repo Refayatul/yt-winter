@@ -5682,5 +5682,35 @@
       }
     ],
     "at": "2026-11-29T19:25:30.545Z"
+  },
+  {
+    "videoId": "FjZmNkYO3RU",
+    "channel": "failure-reconstructed",
+    "contentType": "short",
+    "checkpoint": "12h",
+    "diagnoses": [
+      {
+        "code": "BREAKOUT",
+        "confidence": "medium",
+        "evidence": "view velocity in channel p100",
+        "recommendation": "Nominate adjacent same-cluster topics without duplicating this event.",
+        "specCode": "POTENTIAL_BREAKOUT"
+      },
+      {
+        "code": "LOW_ENGAGEMENT",
+        "confidence": "low",
+        "evidence": "1.01 engagements / 1,000 views",
+        "recommendation": "Contextual comment prompt after the payoff.",
+        "specCode": "LOW_ENGAGEMENT"
+      },
+      {
+        "code": "STRONG_DISCOVERY",
+        "confidence": "medium",
+        "evidence": "991 views vs channel Shorts median 278",
+        "recommendation": "Study the opening and topic; replicate one variable at a time.",
+        "specCode": "STRONG_DISCOVERY"
+      }
+    ],
+    "at": "2026-11-30T07:09:25.809Z"
   }
 ]

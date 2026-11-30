@@ -3,7 +3,7 @@
   "channel": "failure-reconstructed",
   "channelName": "Failure Reconstructed",
   "contentType": "long",
-  "createdAt": "2026-11-02T07:10:06.289Z",
+  "createdAt": "2026-11-30T07:09:22.754Z",
   "topic": {
     "id": "air-france-447-2009",
     "slug": "air-france-447-2009",
@@ -58,9 +58,9 @@
         "basis": "derived"
       },
       "ShortsEvidence": {
-        "value": 84,
+        "value": 79,
         "basis": "measured",
-        "note": "best cluster Short 1317 views vs channel median 446; best subscriber conversion 0.00228; best growth score 96.6 — MODE B: Short proved demand"
+        "note": "best cluster Short 1317 views vs channel median 271; best subscriber conversion 0.00415; best growth score 79.4 — MODE B: Short proved demand"
       },
       "SeriesPotential": {
         "value": 100,
@@ -113,7 +113,7 @@
     "gaps": [
       "2 source(s); long-form needs ≥ 3"
     ],
-    "reuseCount": 1
+    "reuseCount": 2
   },
   "outline": {
     "structure": [
@@ -1202,40 +1202,6 @@
         "ungrammatical": false
       },
       {
-        "title": "Why Air France 447 Should Never Have Happened",
-        "source": "never-happened",
-        "pattern": "why",
-        "scores": {
-          "clarity": 100,
-          "curiosity": 76,
-          "specificity": 92,
-          "truthfulness": 85,
-          "searchIntent": 95,
-          "channelIdentity": 50,
-          "ctrPotential": 97,
-          "novelty": 100,
-          "evergreenPotential": 85,
-          "consequence": 57,
-          "compactness": 100,
-          "recognizability": 98,
-          "nonRedundancy": 100,
-          "factualIntegrity": 85,
-          "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 100
-        },
-        "total": 86,
-        "patternPenalty": 0,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 86,
-        "unsupportedWords": [
-          "have"
-        ],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
         "title": "How Engineers Solved the Air France 447 Failure",
         "source": "engineers-solved",
         "pattern": "how",
@@ -1268,38 +1234,6 @@
         "ungrammatical": false
       },
       {
-        "title": "Why Air France 447 Fell From the Sky",
-        "source": "editorial",
-        "pattern": "why",
-        "scores": {
-          "clarity": 94,
-          "curiosity": 58,
-          "specificity": 92,
-          "truthfulness": 100,
-          "searchIntent": 95,
-          "channelIdentity": 60,
-          "ctrPotential": 77,
-          "novelty": 100,
-          "evergreenPotential": 85,
-          "consequence": 57,
-          "compactness": 100,
-          "recognizability": 98,
-          "nonRedundancy": 100,
-          "factualIntegrity": 100,
-          "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 100
-        },
-        "total": 85,
-        "patternPenalty": 0,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 85,
-        "unsupportedWords": [],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
         "title": "Inside the Engineering Failure of Air France 447",
         "source": "inside-engineering",
         "pattern": "inside",
@@ -1326,38 +1260,6 @@
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
         "adjustedTotal": 85,
-        "unsupportedWords": [],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
-        "title": "Why Air France 447 Failed",
-        "source": "why-failed",
-        "pattern": "why",
-        "scores": {
-          "clarity": 78,
-          "curiosity": 58,
-          "specificity": 92,
-          "truthfulness": 100,
-          "searchIntent": 95,
-          "channelIdentity": 62,
-          "ctrPotential": 85,
-          "novelty": 87,
-          "evergreenPotential": 85,
-          "consequence": 95,
-          "compactness": 100,
-          "recognizability": 98,
-          "nonRedundancy": 87,
-          "factualIntegrity": 100,
-          "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 100
-        },
-        "total": 84,
-        "patternPenalty": 0,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 84,
         "unsupportedWords": [],
         "misleading": false,
         "grammar": [],
@@ -1466,6 +1368,72 @@
         "ungrammatical": false
       },
       {
+        "title": "Why Air France 447 Should Never Have Happened",
+        "source": "never-happened",
+        "pattern": "why",
+        "scores": {
+          "clarity": 100,
+          "curiosity": 76,
+          "specificity": 92,
+          "truthfulness": 85,
+          "searchIntent": 95,
+          "channelIdentity": 50,
+          "ctrPotential": 97,
+          "novelty": 100,
+          "evergreenPotential": 85,
+          "consequence": 57,
+          "compactness": 100,
+          "recognizability": 98,
+          "nonRedundancy": 100,
+          "factualIntegrity": 85,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 70
+        },
+        "total": 86,
+        "patternPenalty": 4,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 82,
+        "unsupportedWords": [
+          "have"
+        ],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
+        "title": "Why Air France 447 Fell From the Sky",
+        "source": "editorial",
+        "pattern": "why",
+        "scores": {
+          "clarity": 94,
+          "curiosity": 58,
+          "specificity": 92,
+          "truthfulness": 100,
+          "searchIntent": 95,
+          "channelIdentity": 60,
+          "ctrPotential": 77,
+          "novelty": 100,
+          "evergreenPotential": 85,
+          "consequence": 57,
+          "compactness": 100,
+          "recognizability": 98,
+          "nonRedundancy": 100,
+          "factualIntegrity": 100,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 70
+        },
+        "total": 85,
+        "patternPenalty": 4,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 81,
+        "unsupportedWords": [],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
         "title": "How One Weakness Brought Down Air France 447",
         "source": "one-weakness",
         "pattern": "how",
@@ -1526,6 +1494,38 @@
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
         "adjustedTotal": 81,
+        "unsupportedWords": [],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
+        "title": "Why Air France 447 Failed",
+        "source": "why-failed",
+        "pattern": "why",
+        "scores": {
+          "clarity": 78,
+          "curiosity": 58,
+          "specificity": 92,
+          "truthfulness": 100,
+          "searchIntent": 95,
+          "channelIdentity": 62,
+          "ctrPotential": 85,
+          "novelty": 87,
+          "evergreenPotential": 85,
+          "consequence": 95,
+          "compactness": 100,
+          "recognizability": 98,
+          "nonRedundancy": 87,
+          "factualIntegrity": 100,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 70
+        },
+        "total": 84,
+        "patternPenalty": 4,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 80,
         "unsupportedWords": [],
         "misleading": false,
         "grammar": [],
@@ -1630,35 +1630,33 @@
         "ungrammatical": false
       },
       {
-        "title": "The Failure Chain That Destroyed Air France 447",
-        "source": "failure-chain",
-        "pattern": "the-x-that",
+        "title": "The Hidden Weakness Inside Air France 447",
+        "source": "hidden-weakness",
+        "pattern": "statement",
         "scores": {
           "clarity": 100,
-          "curiosity": 40,
+          "curiosity": 76,
           "specificity": 92,
-          "truthfulness": 85,
+          "truthfulness": 100,
           "searchIntent": 75,
-          "channelIdentity": 74,
-          "ctrPotential": 73,
-          "novelty": 80,
+          "channelIdentity": 50,
+          "ctrPotential": 89,
+          "novelty": 82,
           "evergreenPotential": 85,
-          "consequence": 95,
+          "consequence": 57,
           "compactness": 100,
           "recognizability": 98,
-          "nonRedundancy": 80,
-          "factualIntegrity": 85,
+          "nonRedundancy": 82,
+          "factualIntegrity": 100,
           "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 100
+          "patternFreshness": 70
         },
-        "total": 79,
-        "patternPenalty": 0,
+        "total": 85,
+        "patternPenalty": 7,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 79,
-        "unsupportedWords": [
-          "destroyed"
-        ],
+        "adjustedTotal": 78,
+        "unsupportedWords": [],
         "misleading": false,
         "grammar": [],
         "ungrammatical": false
@@ -1767,33 +1765,35 @@
         "ungrammatical": false
       },
       {
-        "title": "The Hidden Weakness Inside Air France 447",
-        "source": "hidden-weakness",
-        "pattern": "statement",
+        "title": "The Failure Chain That Destroyed Air France 447",
+        "source": "failure-chain",
+        "pattern": "the-x-that",
         "scores": {
           "clarity": 100,
-          "curiosity": 76,
+          "curiosity": 40,
           "specificity": 92,
-          "truthfulness": 100,
+          "truthfulness": 85,
           "searchIntent": 75,
-          "channelIdentity": 50,
-          "ctrPotential": 89,
-          "novelty": 82,
+          "channelIdentity": 74,
+          "ctrPotential": 73,
+          "novelty": 80,
           "evergreenPotential": 85,
-          "consequence": 57,
+          "consequence": 95,
           "compactness": 100,
           "recognizability": 98,
-          "nonRedundancy": 82,
-          "factualIntegrity": 100,
+          "nonRedundancy": 80,
+          "factualIntegrity": 85,
           "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 10
+          "patternFreshness": 70
         },
-        "total": 85,
-        "patternPenalty": 12,
+        "total": 79,
+        "patternPenalty": 4,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 73,
-        "unsupportedWords": [],
+        "adjustedTotal": 75,
+        "unsupportedWords": [
+          "destroyed"
+        ],
         "misleading": false,
         "grammar": [],
         "ungrammatical": false
@@ -1818,13 +1818,13 @@
           "nonRedundancy": 100,
           "factualIntegrity": 85,
           "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 10
+          "patternFreshness": 70
         },
         "total": 80,
-        "patternPenalty": 12,
+        "patternPenalty": 7,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 68,
+        "adjustedTotal": 73,
         "unsupportedWords": [
           "mistakes"
         ],
@@ -1852,48 +1852,16 @@
           "nonRedundancy": 91,
           "factualIntegrity": 85,
           "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 10
+          "patternFreshness": 70
         },
         "total": 79,
-        "patternPenalty": 12,
+        "patternPenalty": 7,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 67,
+        "adjustedTotal": 72,
         "unsupportedWords": [
           "disaster"
         ],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
-        "title": "The Stall That Lasted Minutes",
-        "source": "editorial",
-        "pattern": "the-x-that",
-        "scores": {
-          "clarity": 84,
-          "curiosity": 40,
-          "specificity": 47,
-          "truthfulness": 100,
-          "searchIntent": 30,
-          "channelIdentity": 60,
-          "ctrPotential": 45,
-          "novelty": 100,
-          "evergreenPotential": 75,
-          "consequence": 42,
-          "compactness": 100,
-          "recognizability": 56,
-          "nonRedundancy": 100,
-          "factualIntegrity": 100,
-          "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 100
-        },
-        "total": 62,
-        "patternPenalty": 0,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 62,
-        "unsupportedWords": [],
         "misleading": false,
         "grammar": [],
         "ungrammatical": false
@@ -1918,13 +1886,45 @@
           "nonRedundancy": 92,
           "factualIntegrity": 100,
           "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 10
+          "patternFreshness": 70
         },
         "total": 67,
-        "patternPenalty": 12,
+        "patternPenalty": 7,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 55,
+        "adjustedTotal": 60,
+        "unsupportedWords": [],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
+        "title": "The Stall That Lasted Minutes",
+        "source": "editorial",
+        "pattern": "the-x-that",
+        "scores": {
+          "clarity": 84,
+          "curiosity": 40,
+          "specificity": 47,
+          "truthfulness": 100,
+          "searchIntent": 30,
+          "channelIdentity": 60,
+          "ctrPotential": 45,
+          "novelty": 100,
+          "evergreenPotential": 75,
+          "consequence": 42,
+          "compactness": 100,
+          "recognizability": 56,
+          "nonRedundancy": 100,
+          "factualIntegrity": 100,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 70
+        },
+        "total": 62,
+        "patternPenalty": 4,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 58,
         "unsupportedWords": [],
         "misleading": false,
         "grammar": [],
@@ -2217,6 +2217,13 @@
       "relationship_type": "SAME_SERIES",
       "relationship_reason": "same series; subject overlap 0.00, same cluster aviation-failures",
       "score": 0.4
+    },
+    {
+      "short_video_id": "3LP2gm1cx4k",
+      "short_slug": "adam-air-574-2007",
+      "relationship_type": "SAME_SERIES",
+      "relationship_reason": "same series; subject overlap 0.20, same cluster aviation-failures",
+      "score": 0.4
     }
   ],
   "nextVideos": {
@@ -2327,7 +2334,7 @@
     "Thumbnail Score": 89,
     "Title Score": 89,
     "LongFormProductionReadinessScore": "83 → BLOCK",
-    "Related Shorts": "hindenburg, eastern-212-1974, united-232-1989, colgan-3407-2009, tenerife-1977",
+    "Related Shorts": "hindenburg, eastern-212-1974, united-232-1989, colgan-3407-2009, tenerife-1977, adam-air-574-2007",
     "Primary Next Video": "The Stall Warning Pilots Pulled Against"
   }
 }
