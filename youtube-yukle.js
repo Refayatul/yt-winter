@@ -316,14 +316,15 @@ async function main() {
 
   // Defense in depth: orchestration already diverts REVIEW/BLOCK, but a direct
   // uploader invocation must not bypass the quality decision either.
-  if (kapiKarari && kapiKarari !== "PUBLISH") {
+  if (kapiKarari && kapiKarari !== "PUBLISH" && !(prepared && kapiKarari === "OWNER_APPROVED_PREPARED")) {
     hataYaz(BASE, IS, `QUALITY_NOT_PUBLISHABLE: ${kapiKarari}`);
     console.error(`Kalite karari ${kapiKarari} — YouTube yuklemesi BLOKE EDILDI.`);
     process.exit(8);
   }
 
   // Narration must be verifiable real speech; an unreviewed fallback voice never reaches YouTube.
-  const sesOnay = require("./lib/shorts-tts").uploadAllowed(CHANNEL, BASE);
+  // A prepared Short has no pipeline narration record (music only); the owner approved the MP4 itself.
+  const sesOnay = prepared ? { ok: true } : require("./lib/shorts-tts").uploadAllowed(CHANNEL, BASE);
   if (!sesOnay.ok) {
     hataYaz(BASE, IS, `NARRATION_NOT_PUBLISHABLE: ${sesOnay.reason}`);
     console.error(`⛔ NARRATION_NOT_PUBLISHABLE: ${sesOnay.reason} — yukleme YAPILMADI.`);

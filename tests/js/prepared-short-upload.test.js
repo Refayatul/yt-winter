@@ -33,6 +33,10 @@ test("uploader schedules a prepared Short at the next 21:00 slot without a quali
   assert.match(src, /const prepared = !!process\.env\.PREPARED_SHORT_SLUG && process\.env\.PREPARED_SHORT_SLUG === IS;/);
   assert.match(src, /if \(prepared && !kapiKarari\) kapiKarari = "OWNER_APPROVED_PREPARED";/);
   assert.match(src, /kapiKarari && \(prepared \|\| \(plan\.gates \|\| \[\]\)\.includes\(kapiKarari\)\)/);
+  // the later defense-in-depth check (QUALITY_NOT_PUBLISHABLE) lets exactly this decision through, only for the prepared slug
+  assert.match(src, /if \(kapiKarari && kapiKarari !== "PUBLISH" && !\(prepared && kapiKarari === "OWNER_APPROVED_PREPARED"\)\) \{/);
+  // a prepared Short carries no pipeline narration record (music only; the owner approved the MP4 itself)
+  assert.match(src, /const sesOnay = prepared \? \{ ok: true \} : require\("\.\/lib\/shorts-tts"\)\.uploadAllowed\(CHANNEL, BASE\);/);
 });
 
 test("workflow: manual only, IB only, media from its own branch, state committed, shared concurrency", () => {
