@@ -219,7 +219,10 @@ async function main() {
   // One exception (Faz 1 stock test): a manual dispatch that named this topic (core/pipeline/impossible-brief.js sets
   // IB_MANUAL_STOCK_SLUG to that one slug; the scheduler and SLA watchdog never do) may upload its stock render.
   const manualStock = !!process.env.IB_MANUAL_STOCK_SLUG && process.env.IB_MANUAL_STOCK_SLUG === IS;
-  if (CHANNEL.config.premiumOnlyUploads && !kuru && !manualStock) {
+  // A prepared Short (assembled outside the pipeline, approved by the owner, uploaded only by the manual
+  // upload-prepared-short.yml workflow, which alone sets PREPARED_SHORT_SLUG to that one slug).
+  const prepared = !!process.env.PREPARED_SHORT_SLUG && process.env.PREPARED_SHORT_SLUG === IS;
+  if (CHANNEL.config.premiumOnlyUploads && !kuru && !manualStock && !prepared) {
     let staged = null; try { staged = JSON.parse(fs.readFileSync(path.join(BASE, "PREMIUM-STAGED.json"), "utf8")); } catch (e) {}
     const sha = require("crypto").createHash("sha256").update(fs.readFileSync(dosya)).digest("hex");
     if (!staged || staged.mediaSha256 !== sha) {
@@ -256,7 +259,8 @@ async function main() {
     const plan = require("./lib/ayar").ayar().publishing.schedule || {};
     const kapi = require("./lib/ortak").jsonOku(require("./lib/kutuphane").paketYolu(IS, "quality-gate.json"), null);
     kapiKarari = kapi ? (kapi.karar || kapi.decision) : null;
-    if (plan.enabled && gizlilik === "private" && !argv.includes("--zamanlama-yok") && kapiKarari && (plan.gates || []).includes(kapiKarari)) {
+    if (prepared && !kapiKarari) kapiKarari = "OWNER_APPROVED_PREPARED";
+    if (plan.enabled && gizlilik === "private" && !argv.includes("--zamanlama-yok") && kapiKarari && (prepared || (plan.gates || []).includes(kapiKarari))) {
       // Bugunun yerel yayin saati (Europe/Istanbul 21:00), gun bossa ve hala
       // gelecekteyse; yoksa sonraki bos gun. Uretim penceresi (calendar.js)
       // uretimin bu saatten en az minLeadMinutes once baslamasini zaten saglar.
