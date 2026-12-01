@@ -1,6 +1,6 @@
 # Growth dashboard
 
-Generated 2026-12-01T03:58:07.839Z. Per-channel baselines are computed separately and never blended.
+Generated 2026-12-01T04:46:45.486Z. Per-channel baselines are computed separately and never blended.
 
 ## Failure Reconstructed
 
@@ -41,7 +41,7 @@ Generated 2026-12-01T03:58:07.839Z. Per-channel baselines are computed separatel
 
 ## ImpossibleBrief
 
-**Shorts health** — last published 2026-11-25T18:00:00.000Z · 27 published · inventory A103/B23/C140/D206 · next: what-if-we-tried-to-drill-through-the-earth (EXPLOIT (0.75): best A topic by SelectionScore)
+**Shorts health** — last published 2026-12-01T18:00:00.000Z · 28 published · inventory A103/B23/C140/D206 · next: what-if-we-tried-to-drill-through-the-earth (EXPLOIT (0.75): best A topic by SelectionScore)
 
 **Long-form health** — cycle 2026-W49: QUALITY_BLOCKED — no candidate passed the long-form quality gate; cadence does not override quality · episodes 0 · lane not due (cycle 2026-W49 already QUALITY_BLOCKED)
 
@@ -78,5 +78,5 @@ Generated 2026-12-01T03:58:07.839Z. Per-channel baselines are computed separatel
 
 ## Cross-channel infrastructure
 
-Channels: failure-reconstructed, impossible-brief · workflows: 40 · growth config present: true
+Channels: failure-reconstructed, impossible-brief · workflows: 41 · growth config present: true
 
