@@ -1,25 +1,27 @@
 {
-  "at": "2026-12-01T05:55:45.710Z",
-  "runId": "46586389605",
+  "at": "2026-12-01T07:07:06.638Z",
+  "runId": "46595498818",
   "rows": [
     {
       "channel": "failure-reconstructed",
-      "outcome": "NOT_DUE",
-      "category": "NOT_DUE",
+      "outcome": "NO_TOPIC",
+      "category": "CONTENT_BLOCKED",
       "scheduled": false,
       "publication": "NOT_SCHEDULED",
       "publishAt": null,
-      "reason": "before production slot 09:00 Europe/Istanbul",
+      "reason": "publication policy signed, but no qualified topic (research below the channel standard, published or reserved)",
       "slug": null,
       "videoId": null,
-      "targetDay": null,
+      "targetDay": "2026-12-01",
       "trigger": {
-        "event": "schedule",
-        "correlationId": null
+        "event": "repository_dispatch",
+        "correlationId": "production-1-20261201T070502Z-23c4d6b9"
       },
       "stages": {
         "RESEARCH": {
-          "status": "not-reached"
+          "status": "skipped",
+          "detail": "publication policy signed, but no qualified topic (research below the channel standard, published or reserved)",
+          "at": "2026-12-01T07:06:45.771Z"
         },
         "SCRIPT": {
           "status": "not-reached"
@@ -59,8 +61,8 @@
       "videoId": null,
       "targetDay": null,
       "trigger": {
-        "event": "schedule",
-        "correlationId": null
+        "event": "repository_dispatch",
+        "correlationId": "production-1-20261201T070502Z-23c4d6b9"
       },
       "stages": {
         "RESEARCH": {

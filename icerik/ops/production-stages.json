@@ -2,62 +2,6 @@
   "channel": "failure-reconstructed",
   "runs": [
     {
-      "runId": "46278071731",
-      "attempt": "1",
-      "startedAt": "2026-11-29T15:23:42.641Z",
-      "publish": true,
-      "trigger": {
-        "event": "schedule",
-        "correlationId": null
-      },
-      "targetDay": "2026-11-29",
-      "slug": "fern-hollow-bridge-2022",
-      "outcome": "UPLOADED",
-      "reason": "premium FR-fern-hollow-bridge-2022 FjZmNkYO3RU",
-      "stages": {
-        "RESEARCH": {
-          "status": "done",
-          "detail": "FR-fern-hollow-bridge-2022",
-          "at": "2026-11-29T15:26:21.097Z"
-        },
-        "SCRIPT": {
-          "status": "not-reached"
-        },
-        "ASSETS": {
-          "status": "not-reached"
-        },
-        "NARRATION": {
-          "status": "not-reached"
-        },
-        "RENDER": {
-          "status": "done",
-          "detail": "premium final",
-          "at": "2026-11-29T15:26:21.098Z"
-        },
-        "QA": {
-          "status": "done",
-          "detail": "objective PASS, publish gate PUBLISH_APPROVED",
-          "at": "2026-11-29T15:26:21.098Z"
-        },
-        "UPLOAD": {
-          "status": "done",
-          "detail": "FjZmNkYO3RU",
-          "at": "2026-11-29T15:26:21.099Z"
-        },
-        "SCHEDULE": {
-          "status": "done",
-          "detail": "2026-11-29T18:00:00.000Z",
-          "at": "2026-11-29T15:26:21.099Z"
-        },
-        "PUBLISH": {
-          "status": "scheduled",
-          "detail": "YouTube makes it public at 2026-11-29T18:00:00.000Z",
-          "at": "2026-11-29T15:26:21.100Z"
-        }
-      },
-      "finishedAt": "2026-11-29T15:26:21.100Z"
-    },
-    {
       "runId": "46280109289",
       "attempt": "1",
       "startedAt": "2026-11-29T15:45:51.153Z",
@@ -1338,6 +1282,52 @@
         }
       },
       "finishedAt": "2026-12-01T05:55:25.120Z"
+    },
+    {
+      "runId": "46595498818",
+      "attempt": "1",
+      "startedAt": "2026-12-01T07:06:42.642Z",
+      "publish": true,
+      "trigger": {
+        "event": "repository_dispatch",
+        "correlationId": "production-1-20261201T070502Z-23c4d6b9"
+      },
+      "targetDay": "2026-12-01",
+      "slug": null,
+      "outcome": "NO_TOPIC",
+      "reason": "publication policy signed, but no qualified topic (research below the channel standard, published or reserved)",
+      "stages": {
+        "RESEARCH": {
+          "status": "skipped",
+          "detail": "publication policy signed, but no qualified topic (research below the channel standard, published or reserved)",
+          "at": "2026-12-01T07:06:45.771Z"
+        },
+        "SCRIPT": {
+          "status": "not-reached"
+        },
+        "ASSETS": {
+          "status": "not-reached"
+        },
+        "NARRATION": {
+          "status": "not-reached"
+        },
+        "RENDER": {
+          "status": "not-reached"
+        },
+        "QA": {
+          "status": "not-reached"
+        },
+        "UPLOAD": {
+          "status": "not-reached"
+        },
+        "SCHEDULE": {
+          "status": "not-reached"
+        },
+        "PUBLISH": {
+          "status": "not-reached"
+        }
+      },
+      "finishedAt": "2026-12-01T07:06:45.771Z"
     }
   ]
 }
