@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-01T13:07:06.640Z",
-  "runId": "46652651941",
+  "at": "2026-12-01T16:37:40.047Z",
+  "runId": "46693087728",
   "rows": [
     {
       "channel": "failure-reconstructed",
@@ -9,64 +9,19 @@
       "scheduled": false,
       "publication": "NOT_SCHEDULED",
       "publishAt": null,
-      "reason": "publication policy signed, but no qualified topic (research below the channel standard, published or reserved)",
+      "reason": "NO_QUALIFIED_TOPIC: 0 A/B, 0 C (C fallback disabled); skipping is better than publishing weak content [53 unused A topic(s), best viral score 74 < minimum 75; 12 topic(s) at the minimum are bucket B/C, not selectable]",
       "slug": null,
       "videoId": null,
       "targetDay": "2026-12-01",
       "trigger": {
         "event": "repository_dispatch",
-        "correlationId": "production-2-20261201T130502Z-97bef3a9"
+        "correlationId": null
       },
       "stages": {
         "RESEARCH": {
-          "status": "skipped",
-          "detail": "publication policy signed, but no qualified topic (research below the channel standard, published or reserved)",
-          "at": "2026-12-01T13:06:34.376Z"
-        },
-        "SCRIPT": {
-          "status": "not-reached"
-        },
-        "ASSETS": {
-          "status": "not-reached"
-        },
-        "NARRATION": {
-          "status": "not-reached"
-        },
-        "RENDER": {
-          "status": "not-reached"
-        },
-        "QA": {
-          "status": "not-reached"
-        },
-        "UPLOAD": {
-          "status": "not-reached"
-        },
-        "SCHEDULE": {
-          "status": "not-reached"
-        },
-        "PUBLISH": {
-          "status": "not-reached"
-        }
-      }
-    },
-    {
-      "channel": "impossible-brief",
-      "outcome": "NOT_DUE",
-      "category": "NOT_DUE",
-      "scheduled": false,
-      "publication": "NOT_SCHEDULED",
-      "publishAt": null,
-      "reason": "today's Short already exists (what-if-the-moon-kept-getting-closer)",
-      "slug": null,
-      "videoId": null,
-      "targetDay": null,
-      "trigger": {
-        "event": "repository_dispatch",
-        "correlationId": "production-2-20261201T130502Z-97bef3a9"
-      },
-      "stages": {
-        "RESEARCH": {
-          "status": "not-reached"
+          "status": "failed",
+          "detail": "NO_QUALIFIED_TOPIC: 0 A/B, 0 C (C fallback disabled); skipping is better than publishing weak content [53 unused A topic(s), best viral score 74 < minimum 75; 12 topic(s) at the minimum are bucket B/C, not selectable]",
+          "at": "2026-12-01T16:37:39.986Z"
         },
         "SCRIPT": {
           "status": "not-reached"

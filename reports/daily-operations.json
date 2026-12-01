@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T13:07:06.455Z",
+  "generatedAt": "2026-12-01T16:37:49.400Z",
   "date": "2026-12-01",
   "channels": [
     {
@@ -15,13 +15,13 @@
       "publishTime": null,
       "videoId": null,
       "analyticsHealth": "measured",
-      "schedulerHealth": "pending-before-deadline",
+      "schedulerHealth": "sla-missed-or-channel-disabled",
       "backlog": 338,
       "errors": 20,
       "inventory": {
         "channel": "failure-reconstructed",
         "channelName": "Failure Reconstructed",
-        "calculatedAt": "2026-12-01T13:07:06.498Z",
+        "calculatedAt": "2026-12-01T16:37:49.437Z",
         "qualifiedTopics": 388,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -857,10 +857,10 @@
           ]
         },
         "ops24h": {
-          "analytics.partial": 2
+          "analytics.partial": 1
         },
         "quota": {
-          "usedToday": 7,
+          "usedToday": 15,
           "budget": 9800,
           "project": "1012165386949"
         },
@@ -869,7 +869,7 @@
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 33,
-          "subscribersAt": "2026-12-01T13:06:38.207Z",
+          "subscribersAt": "2026-12-01T16:37:40.393Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {
@@ -917,7 +917,7 @@
       "inventory": {
         "channel": "impossible-brief",
         "channelName": "ImpossibleBrief",
-        "calculatedAt": "2026-12-01T13:07:06.581Z",
+        "calculatedAt": "2026-12-01T16:37:49.508Z",
         "qualifiedTopics": 500,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -1013,14 +1013,14 @@
           "errors": []
         },
         "ops24h": {
-          "analytics.load": 2,
           "publish.success": 1,
-          "publish.scheduled_verified": 1
+          "publish.scheduled_verified": 1,
+          "analytics.load": 1
         },
         "quota": {
-          "usedToday": 8,
+          "usedToday": 0,
           "budget": 9800,
-          "project": "684098966511"
+          "project": "channel:impossible-brief"
         },
         "monetization": {
           "channel": "impossible-brief",
