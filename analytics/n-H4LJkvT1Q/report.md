@@ -9,10 +9,11 @@ https://youtu.be/n-H4LJkvT1Q
 | 1d | 2026-11-18 | 50 | 0 | 1 | — | — |  |
 | 3d | 2026-11-20 | 74 | 0 | 1 | 46.16 | 0 | Shorts feed 60%, Search 37% |
 | 7d | 2026-11-24 | 78 | 0 | 1 | 45.25 | 0 | Search 53%, Shorts feed 45% |
+| 14d | 2026-12-02 | 79 | 0 | 1 | 44.65 | 0 | Search 56%, Shorts feed 43% |
 
-## Diagnosis at 7d
+## Diagnosis at 14d
 
-- **INSUFFICIENT_DATA** (high) — 78 views after 7 days — too early/small for rate-based conclusions.
+- **INSUFFICIENT_DATA** (high) — 79 views after 15 days — too early/small for rate-based conclusions.
 
 ## Suggested interventions
 
@@ -20,9 +21,9 @@ https://youtu.be/n-H4LJkvT1Q
 
 ## First major observed retention drop
 
-- Timestamp: 3s; magnitude: 15 percentage points.
-- Active sentence: A dam above Williamsburg, Massachusetts, burst one morning.
+- Timestamp: 15s; magnitude: 14 percentage points.
+- Active sentence: Its design had been changed to save money.
 - Visual type: REAL ARCHIVAL IMAGE
 - This is an observed alignment, not proof that the sentence or visual caused the drop.
 
-Views gained between 3d and 7d: 4.
+Views gained between 7d and 14d: 1.

@@ -1,10 +1,10 @@
 # Growth dashboard
 
-Generated 2026-12-01T13:07:03.719Z. Per-channel baselines are computed separately and never blended.
+Generated 2026-12-02T01:54:43.675Z. Per-channel baselines are computed separately and never blended.
 
 ## Failure Reconstructed
 
-**Shorts health** — last published 2026-11-29T18:00:00.000Z · 50 published · inventory A74/B142/C60/D59 · next: swissair-111-1998 (EXPLOIT (0.75): best A topic by SelectionScore)
+**Shorts health** — last published 2026-11-29T18:00:00.000Z · 50 published · inventory A75/B141/C60/D59 · next: swissair-111-1998 (EXPLOIT (0.75): best A topic by SelectionScore)
 
 **Long-form health** — cycle 2026-W49: QUALITY_BLOCKED — no candidate passed the long-form quality gate; cadence does not override quality · episodes 0 · lane not due (cycle 2026-W49 already QUALITY_BLOCKED)
 
@@ -49,9 +49,9 @@ Generated 2026-12-01T13:07:03.719Z. Per-channel baselines are computed separatel
 
 **Content clusters** — 7 · integrity OK
 
-**Growth / subscriber conversion** — tracked 26 · subs/1k Shorts 0 · subs/1k long n/a
+**Growth / subscriber conversion** — tracked 27 · subs/1k Shorts 0 · subs/1k long n/a
 
-**Learning** — Shorts adaptive (n=25, adopted 0) · Long-form heuristics-only (n=0)
+**Learning** — Shorts adaptive (n=26, adopted 0) · Long-form heuristics-only (n=0)
 
 **Short → Long funnel** — 0 link(s), 0 long→long, 0 pending RELATED_VIDEO_MANUAL_ACTION_REQUIRED
 
@@ -59,9 +59,9 @@ Generated 2026-12-01T13:07:03.719Z. Per-channel baselines are computed separatel
 
 - what-if-human-heat-tolerance-doubled-overnight (C): VideoPotential 71 in experimental band 58–71; boilerplate 0.5
 - could-we-function-with-half-human-heat-tolerance (C): VideoPotential 71 in experimental band 58–71; boilerplate 0.5
-- if-a-rogue-planet-vanished-right-now-what-would-change-first (C): VideoPotential 72 in experimental band 58–71; boilerplate 0.5
-- could-commercial-fusion-power-scale-worldwide-in-ten-years (C): VideoPotential 68 in experimental band 58–71; boilerplate 0.67
+- if-a-rogue-planet-vanished-right-now-what-would-change-first (C): VideoPotential 73 in experimental band 58–71; boilerplate 0.5
 - if-a-rogue-planet-moved-twice-as-close-when-would-earth-notice (C): VideoPotential 72 in experimental band 58–71; boilerplate 0.5
+- could-commercial-fusion-power-scale-worldwide-in-ten-years (C): VideoPotential 68 in experimental band 58–71; boilerplate 0.67
 
 **Recent alerts**
 
