@@ -1,6 +1,6 @@
 # Growth dashboard
 
-Generated 2026-12-02T03:15:43.225Z. Per-channel baselines are computed separately and never blended.
+Generated 2026-12-02T03:58:32.232Z. Per-channel baselines are computed separately and never blended.
 
 ## Failure Reconstructed
 
