@@ -1,6 +1,6 @@
 # Growth dashboard
 
-Generated 2026-12-02T01:54:43.675Z. Per-channel baselines are computed separately and never blended.
+Generated 2026-12-02T03:15:43.225Z. Per-channel baselines are computed separately and never blended.
 
 ## Failure Reconstructed
 
@@ -60,8 +60,8 @@ Generated 2026-12-02T01:54:43.675Z. Per-channel baselines are computed separatel
 - what-if-human-heat-tolerance-doubled-overnight (C): VideoPotential 71 in experimental band 58–71; boilerplate 0.5
 - could-we-function-with-half-human-heat-tolerance (C): VideoPotential 71 in experimental band 58–71; boilerplate 0.5
 - if-a-rogue-planet-vanished-right-now-what-would-change-first (C): VideoPotential 73 in experimental band 58–71; boilerplate 0.5
-- if-a-rogue-planet-moved-twice-as-close-when-would-earth-notice (C): VideoPotential 72 in experimental band 58–71; boilerplate 0.5
 - could-commercial-fusion-power-scale-worldwide-in-ten-years (C): VideoPotential 68 in experimental band 58–71; boilerplate 0.67
+- if-a-rogue-planet-moved-twice-as-close-when-would-earth-notice (C): VideoPotential 72 in experimental band 58–71; boilerplate 0.5
 
 **Recent alerts**
 
