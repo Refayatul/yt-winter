@@ -10,8 +10,8 @@ _none_
 
 | Word | Type | Why |
 |---|---|---|
-| Long | proper-noun | name/place — confirm the voice pronounces it correctly |
-| Island | proper-noun | name/place — confirm the voice pronounces it correctly |
+| TWA | abbreviation | TTS may read as a word or spell it — add to config/pronunciation.json |
+| Flight | proper-noun | name/place — confirm the voice pronounces it correctly |
 
 ## AI-cliché phrases
 

@@ -2,50 +2,6 @@
   "channel": "failure-reconstructed",
   "runs": [
     {
-      "runId": "46311620137",
-      "attempt": "1",
-      "startedAt": "2026-11-29T21:22:04.783Z",
-      "publish": true,
-      "trigger": {
-        "event": "schedule",
-        "correlationId": null
-      },
-      "targetDay": null,
-      "slug": null,
-      "outcome": "NOT_DUE",
-      "reason": "before production slot 09:00 Europe/Istanbul",
-      "stages": {
-        "RESEARCH": {
-          "status": "not-reached"
-        },
-        "SCRIPT": {
-          "status": "not-reached"
-        },
-        "ASSETS": {
-          "status": "not-reached"
-        },
-        "NARRATION": {
-          "status": "not-reached"
-        },
-        "RENDER": {
-          "status": "not-reached"
-        },
-        "QA": {
-          "status": "not-reached"
-        },
-        "UPLOAD": {
-          "status": "not-reached"
-        },
-        "SCHEDULE": {
-          "status": "not-reached"
-        },
-        "PUBLISH": {
-          "status": "not-reached"
-        }
-      },
-      "finishedAt": "2026-11-29T21:22:04.797Z"
-    },
-    {
       "runId": "46314100756",
       "attempt": "1",
       "startedAt": "2026-11-29T21:48:30.650Z",
@@ -1334,6 +1290,66 @@
         }
       },
       "finishedAt": "2026-12-02T05:56:04.078Z"
+    },
+    {
+      "runId": "46822770104",
+      "attempt": "1",
+      "startedAt": "2026-12-02T06:12:46.480Z",
+      "publish": true,
+      "trigger": {
+        "event": "schedule",
+        "correlationId": null
+      },
+      "targetDay": "2026-12-02",
+      "slug": "twa-800-1996",
+      "outcome": "UPLOADED",
+      "reason": null,
+      "stages": {
+        "RESEARCH": {
+          "status": "done",
+          "detail": "growth queue selected twa-800-1996",
+          "at": "2026-12-02T06:14:29.110Z"
+        },
+        "SCRIPT": {
+          "status": "done",
+          "detail": "pre gate REVIEW 81",
+          "at": "2026-12-02T06:14:29.342Z"
+        },
+        "ASSETS": {
+          "status": "done",
+          "at": "2026-12-02T06:14:32.289Z"
+        },
+        "NARRATION": {
+          "status": "done",
+          "at": "2026-12-02T06:16:53.931Z"
+        },
+        "RENDER": {
+          "status": "done",
+          "at": "2026-12-02T06:16:53.932Z"
+        },
+        "QA": {
+          "status": "done",
+          "detail": "final gate PUBLISH 85",
+          "at": "2026-12-02T06:16:55.785Z"
+        },
+        "UPLOAD": {
+          "status": "done",
+          "detail": "qeDBpK7-14E",
+          "at": "2026-12-02T06:17:01.351Z"
+        },
+        "SCHEDULE": {
+          "status": "done",
+          "detail": "2026-12-02T18:00:00.000Z",
+          "at": "2026-12-02T06:17:01.351Z"
+        },
+        "PUBLISH": {
+          "status": "scheduled",
+          "detail": "YouTube makes it public at 2026-12-02T18:00:00.000Z",
+          "at": "2026-12-02T06:17:01.352Z"
+        }
+      },
+      "finishedAt": "2026-12-02T06:17:01.397Z",
+      "videoId": "qeDBpK7-14E"
     }
   ]
 }

@@ -10,8 +10,8 @@ _none_
 
 | Word | Type | Why |
 |---|---|---|
-| DC-10 | alphanumeric | mixed letters/digits (e.g. B-25) — verify spoken form |
-| Chicago | proper-noun | name/place — confirm the voice pronounces it correctly |
+| PYLON | abbreviation | TTS may read as a word or spell it — add to config/pronunciation.json |
+| FAILS | abbreviation | TTS may read as a word or spell it — add to config/pronunciation.json |
 
 ## AI-cliché phrases
 

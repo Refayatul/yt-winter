@@ -1,17 +1,17 @@
-# Quality gate — twa-800-1996 (pre)
+# Quality gate — twa-800-1996 (final)
 
-**REVIEW** — 80/100 (PUBLISH ≥ 85, REVIEW ≥ 70)
+**PUBLISH** — 85/100 (PUBLISH ≥ 85, REVIEW ≥ 70)
 
 | Component | Score | Notes |
 |---|---:|---|
-| TITLE | 48 | "An Empty Fuel Tank Destroyed TWA Flight 800" (engine 44) |
-| THUMBNAIL | 96 |  |
-| HOOK | 70 | 5-12s: missing an unexpected detail; 12-20s: no central mystery or problem is posed |
-| SCRIPT | 82 | 2 pronunciation risk(s); no concrete numbers |
-| ORIGINALITY | 88 |  |
-| VISUAL QUALITY | 80 (est.) | not rendered yet — source plan only |
-| ENGINEERING DEPTH | 85 |  |
+| TITLE | 49 | "How TWA 800 Really Failed" (engine 44.7) |
+| THUMBNAIL | 100 |  |
+| HOOK | 60 | 5-12s: missing an unexpected detail; 12-20s: no central mystery or problem is posed |
+| SCRIPT | 92 | 2 pronunciation risk(s) |
+| ORIGINALITY | 79 |  |
+| VISUAL QUALITY | 100 |  |
+| ENGINEERING DEPTH | 100 |  |
 | SOURCE QUALITY | 100 |  |
-| AUDIO | 75 (est.) | not rendered yet — measured at the final gate |
+| AUDIO | 100 |  |
 
 _Scores are editorial heuristics plus real measurements (loudness, resolution, duration) at the final stage. They guide review; they do not predict views._

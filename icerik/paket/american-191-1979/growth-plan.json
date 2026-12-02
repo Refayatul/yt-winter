@@ -3,7 +3,7 @@
   "channel": "failure-reconstructed",
   "channelName": "Failure Reconstructed",
   "contentType": "short",
-  "createdAt": "2026-10-12T15:06:58.981Z",
+  "createdAt": "2026-12-02T06:12:49.887Z",
   "topic": {
     "id": "american-191-1979",
     "slug": "american-191-1979",
@@ -31,7 +31,7 @@
       "TopicDemandScore": {
         "value": 77,
         "basis": "measured",
-        "note": "Wikipedia monthly pageviews: American Airlines Flight 191 (73208)"
+        "note": "Wikipedia monthly pageviews: American Airlines Flight 191 (74249)"
       },
       "CuriosityScore": {
         "value": 84,
@@ -117,11 +117,11 @@
       },
       "archival_footage_potential": {
         "value": 80,
-        "basis": "inventory-signal"
+        "basis": "animation-potential"
       },
       "first_frame_potential": {
         "value": 82,
-        "basis": "derived"
+        "basis": "animation-potential"
       },
       "title_potential": {
         "value": 92,
@@ -157,9 +157,9 @@
         "basis": "derived"
       },
       "historical_similarity": {
-        "value": 58,
+        "value": 53,
         "basis": "learned",
-        "note": "2 same-cluster upload(s), breakout rate 0"
+        "note": "6 same-cluster upload(s), breakout rate 0"
       },
       "subscriber_conversion_potential": {
         "value": 50,
@@ -188,14 +188,14 @@
         "note": "published-title similarity 0.11"
       },
       "saturation_risk": {
-        "value": -11,
+        "value": -34,
         "basis": "penalty",
-        "note": "2 published / 53 inventory in cluster"
+        "note": "6 published / 53 inventory in cluster"
       },
       "recent_fatigue_risk": {
-        "value": -44,
+        "value": -22,
         "basis": "penalty",
-        "note": "2 same-family upload(s) in the last 30 days"
+        "note": "1 same-family upload(s) in the last 30 days"
       },
       "source_confidence_risk": {
         "value": -22,
@@ -238,23 +238,23 @@
       "weak_footage_risk": 1
     },
     "viralCalculation": {
-      "positive": 81,
-      "penalty": 6.4,
+      "positive": 80.8,
+      "penalty": 5.8,
       "penaltyScale": 0.3
     },
     "weights": {
-      "TopicDemandScore": 1.337,
-      "CuriosityScore": 1.2,
-      "HookPotentialScore": 1.32,
-      "VisualImpactScore": 1.32,
-      "EmotionalImpactScore": 1.12,
-      "StoryCompressionScore": 1.04,
-      "RewatchPotentialScore": 1.26,
-      "SharePotentialScore": 1.32,
-      "CommentPotentialScore": 0.6,
-      "SubscriberConversionPotential": 1.16,
-      "NoveltyScore": 0.8,
-      "AudienceFitScore": 1.12,
+      "TopicDemandScore": 1.5,
+      "CuriosityScore": 1.658,
+      "HookPotentialScore": 1.65,
+      "VisualImpactScore": 1.1,
+      "EmotionalImpactScore": 1.649,
+      "StoryCompressionScore": 1.3,
+      "RewatchPotentialScore": 1.05,
+      "SharePotentialScore": 1.5,
+      "CommentPotentialScore": 0.831,
+      "SubscriberConversionPotential": 1.45,
+      "NoveltyScore": 0.932,
+      "AudienceFitScore": 1.4,
       "SourceQualityScore": 1.1,
       "ChannelFitScore": 0.8
     },
@@ -321,11 +321,11 @@
       },
       "archival_footage_potential": {
         "value": 80,
-        "basis": "inventory-signal"
+        "basis": "animation-potential"
       },
       "first_frame_potential": {
         "value": 82,
-        "basis": "derived"
+        "basis": "animation-potential"
       },
       "title_potential": {
         "value": 92,
@@ -361,9 +361,9 @@
         "basis": "derived"
       },
       "historical_similarity": {
-        "value": 58,
+        "value": 53,
         "basis": "learned",
-        "note": "2 same-cluster upload(s), breakout rate 0"
+        "note": "6 same-cluster upload(s), breakout rate 0"
       },
       "subscriber_conversion_potential": {
         "value": 50,
@@ -392,14 +392,14 @@
         "note": "published-title similarity 0.11"
       },
       "saturation_risk": {
-        "value": -11,
+        "value": -34,
         "basis": "penalty",
-        "note": "2 published / 53 inventory in cluster"
+        "note": "6 published / 53 inventory in cluster"
       },
       "recent_fatigue_risk": {
-        "value": -44,
+        "value": -22,
         "basis": "penalty",
-        "note": "2 same-family upload(s) in the last 30 days"
+        "note": "1 same-family upload(s) in the last 30 days"
       },
       "source_confidence_risk": {
         "value": -22,
@@ -413,7 +413,3319 @@
       }
     }
   },
-  "topicDecision": null,
+  "topicDecision": {
+    "schema": "growth-topic-decision/1",
+    "channel": "failure-reconstructed",
+    "contentType": "short",
+    "date": "2026-12-02",
+    "createdAt": "2026-12-02T06:12:47.359Z",
+    "mode": "EXPLOIT",
+    "modeRoll": 0.481,
+    "pool": {
+      "minimum": 20,
+      "target": 50,
+      "count": 22,
+      "meetsMinimum": true,
+      "candidates": [
+        {
+          "topicId": "american-191-1979",
+          "slug": "american-191-1979",
+          "topic": "The Forklift Shortcut That Tore an Engine Off a DC-10",
+          "cluster": "aviation-failures",
+          "bucket": "A",
+          "viralScore": 75,
+          "videoPotentialScore": 84,
+          "selectionScore": 77,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 84,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 77,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 70,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 80,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 82,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 92,
+              "basis": "derived",
+              "note": "4 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 79,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 92,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 53,
+              "basis": "learned",
+              "note": "6 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 71,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 85,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": -11,
+              "basis": "penalty",
+              "note": "published-title similarity 0.11"
+            },
+            "saturation_risk": {
+              "value": -34,
+              "basis": "penalty",
+              "note": "6 published / 53 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "1 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "78/100 source quality"
+            },
+            "weak_footage_risk": {
+              "value": -15,
+              "basis": "penalty",
+              "note": "archival stills available"
+            }
+          },
+          "selectedHook": {
+            "family": "shocking_consequence",
+            "spoken": "PYLON FAILS AT TAKE-OFF.",
+            "score": 79
+          },
+          "rejectionReasons": [
+            "VideoPotential 84 ≥ 80",
+            "hook 79",
+            "sources 78"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "twa-800-1996",
+          "slug": "twa-800-1996",
+          "topic": "An Empty Fuel Tank Destroyed TWA Flight 800",
+          "cluster": "aviation-failures",
+          "bucket": "A",
+          "viralScore": 75,
+          "videoPotentialScore": 84,
+          "selectionScore": 77,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 84,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 75,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 70,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 80,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 82,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 92,
+              "basis": "derived",
+              "note": "4 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 86,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 79,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 92,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 88,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 53,
+              "basis": "learned",
+              "note": "6 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 74,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 85,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": -10,
+              "basis": "penalty",
+              "note": "published-title similarity 0.10"
+            },
+            "saturation_risk": {
+              "value": -34,
+              "basis": "penalty",
+              "note": "6 published / 53 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "1 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "78/100 source quality"
+            },
+            "weak_footage_risk": {
+              "value": -15,
+              "basis": "penalty",
+              "note": "archival stills available"
+            }
+          },
+          "selectedHook": {
+            "family": "shocking_consequence",
+            "spoken": "TWA Flight 800 exploded shortly after take-off from New York.",
+            "score": 82
+          },
+          "rejectionReasons": [
+            "VideoPotential 84 ≥ 80",
+            "hook 82",
+            "sources 78"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "air-florida-90-1982",
+          "slug": "air-florida-90-1982",
+          "topic": "Ice on the Sensors Made the Engines Lie",
+          "cluster": "aviation-failures",
+          "bucket": "A",
+          "viralScore": 76,
+          "videoPotentialScore": 83,
+          "selectionScore": 77,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 86,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 66,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 80,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 75,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 80,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 82,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 92,
+              "basis": "derived",
+              "note": "4 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 74,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 93,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 86,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 53,
+              "basis": "learned",
+              "note": "6 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 73,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 85,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "no published-title collision"
+            },
+            "saturation_risk": {
+              "value": -34,
+              "basis": "penalty",
+              "note": "6 published / 53 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "1 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "78/100 source quality"
+            },
+            "weak_footage_risk": {
+              "value": -15,
+              "basis": "penalty",
+              "note": "archival stills available"
+            }
+          },
+          "selectedHook": {
+            "family": "mechanism_reveal",
+            "spoken": "Air Florida 90 failed because engine anti-ice left off.",
+            "score": 81
+          },
+          "rejectionReasons": [
+            "VideoPotential 83 ≥ 80",
+            "hook 81",
+            "sources 78"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "comair-5191-2006",
+          "slug": "comair-5191-2006",
+          "topic": "The Jet That Took Off From the Wrong Runway",
+          "cluster": "aviation-failures",
+          "bucket": "A",
+          "viralScore": 75,
+          "videoPotentialScore": 83,
+          "selectionScore": 77,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 91,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 64,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 80,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 80,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 82,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 92,
+              "basis": "derived",
+              "note": "4 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 86,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 76,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 53,
+              "basis": "learned",
+              "note": "6 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 73,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 85,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": -11,
+              "basis": "penalty",
+              "note": "published-title similarity 0.11"
+            },
+            "saturation_risk": {
+              "value": -34,
+              "basis": "penalty",
+              "note": "6 published / 53 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "1 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "78/100 source quality"
+            },
+            "weak_footage_risk": {
+              "value": -15,
+              "basis": "penalty",
+              "note": "archival stills available"
+            }
+          },
+          "selectedHook": {
+            "family": "mechanism_reveal",
+            "spoken": "Comair 5191 failed because take-off from a short.",
+            "score": 81
+          },
+          "rejectionReasons": [
+            "VideoPotential 83 ≥ 80",
+            "hook 81",
+            "sources 78"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "japan-airlines-123-1985",
+          "slug": "japan-airlines-123-1985",
+          "topic": "One Row of Rivets Instead of Two — 520 Died",
+          "cluster": "aviation-failures",
+          "bucket": "A",
+          "viralScore": 75,
+          "videoPotentialScore": 83,
+          "selectionScore": 77,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 79,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 76,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 70,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 75,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 80,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 82,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 92,
+              "basis": "derived",
+              "note": "4 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 76,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 88,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 98,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 53,
+              "basis": "learned",
+              "note": "6 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 72,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 85,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 75,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": -9,
+              "basis": "penalty",
+              "note": "published-title similarity 0.09"
+            },
+            "saturation_risk": {
+              "value": -34,
+              "basis": "penalty",
+              "note": "6 published / 53 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "1 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -25,
+              "basis": "penalty",
+              "note": "75/100 source quality"
+            },
+            "weak_footage_risk": {
+              "value": -15,
+              "basis": "penalty",
+              "note": "archival stills available"
+            }
+          },
+          "selectedHook": {
+            "family": "hidden_cause",
+            "spoken": "Fatigue cracks grew until the bulkhead burst.",
+            "score": 80
+          },
+          "rejectionReasons": [
+            "VideoPotential 83 ≥ 80",
+            "hook 80",
+            "sources 75"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "valujet-592-1996",
+          "slug": "valujet-592-1996",
+          "topic": "The Mislabelled Boxes That Burned ValuJet 592",
+          "cluster": "aviation-failures",
+          "bucket": "A",
+          "viralScore": 76,
+          "videoPotentialScore": 82,
+          "selectionScore": 77,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 93,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 65,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 75,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 80,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 82,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 92,
+              "basis": "derived",
+              "note": "4 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 86,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 93,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 80,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 53,
+              "basis": "learned",
+              "note": "6 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 71,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 85,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": -11,
+              "basis": "penalty",
+              "note": "published-title similarity 0.11"
+            },
+            "saturation_risk": {
+              "value": -34,
+              "basis": "penalty",
+              "note": "6 published / 53 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "1 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "78/100 source quality"
+            },
+            "weak_footage_risk": {
+              "value": -15,
+              "basis": "penalty",
+              "note": "archival stills available"
+            }
+          },
+          "selectedHook": {
+            "family": "shocking_consequence",
+            "spoken": "FIRE BURNS THROUGH THE FLOOR.",
+            "score": 79
+          },
+          "rejectionReasons": [
+            "VideoPotential 82 ≥ 80",
+            "hook 79",
+            "sources 78"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "ups-1354-2013",
+          "slug": "ups-1354-2013",
+          "topic": "A Tired Crew Flew an Unstable Approach Into a Hill",
+          "cluster": "aviation-failures",
+          "bucket": "A",
+          "viralScore": 75,
+          "videoPotentialScore": 82,
+          "selectionScore": 76,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 84,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 62,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 70,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 80,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 82,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 92,
+              "basis": "derived",
+              "note": "4 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 86,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 92,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 76,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 53,
+              "basis": "learned",
+              "note": "6 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 70,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 85,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "no published-title collision"
+            },
+            "saturation_risk": {
+              "value": -34,
+              "basis": "penalty",
+              "note": "6 published / 53 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "1 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "78/100 source quality"
+            },
+            "weak_footage_risk": {
+              "value": -15,
+              "basis": "penalty",
+              "note": "archival stills available"
+            }
+          },
+          "selectedHook": {
+            "family": "mechanism_reveal",
+            "spoken": "UPS 1354 failed because continued unstable non-precision approach below minimums.",
+            "score": 78
+          },
+          "rejectionReasons": [
+            "VideoPotential 82 ≥ 80",
+            "hook 78",
+            "sources 78"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "uss-iowa-turret-1989",
+          "slug": "uss-iowa-turret-1989",
+          "topic": "The Navy Blamed a Sailor. Scientists Found Another Cause",
+          "cluster": "fire-and-explosions",
+          "bucket": "B",
+          "viralScore": 75,
+          "videoPotentialScore": 83,
+          "selectionScore": 77,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 84,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 58,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 70,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 80,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 82,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 92,
+              "basis": "derived",
+              "note": "4 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 86,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 92,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 39,
+              "basis": "learned",
+              "note": "3 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 69,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 85,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 75,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "no published-title collision"
+            },
+            "saturation_risk": {
+              "value": -24,
+              "basis": "penalty",
+              "note": "3 published / 37 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "1 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -25,
+              "basis": "penalty",
+              "note": "75/100 source quality"
+            },
+            "weak_footage_risk": {
+              "value": -15,
+              "basis": "penalty",
+              "note": "archival stills available"
+            }
+          },
+          "selectedHook": {
+            "family": "hidden_cause",
+            "spoken": "Fire tore through the gunroom.",
+            "score": 77
+          },
+          "rejectionReasons": [
+            "VideoPotential 83 ≥ 72",
+            "not A: hook 77 < 78"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "a400m-seville-2015",
+          "slug": "a400m-seville-2015",
+          "topic": "Missing Engine Data Made Three Engines Freeze After Take-Off",
+          "cluster": "software-and-control-failures",
+          "bucket": "B",
+          "viralScore": 76,
+          "videoPotentialScore": 81,
+          "selectionScore": 77,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 84,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 72,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 70,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 80,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 82,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 92,
+              "basis": "derived",
+              "note": "4 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 86,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 80,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 92,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 60,
+              "basis": "learned",
+              "note": "1 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.02 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 70,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 68,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 85,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 75,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": -8,
+              "basis": "penalty",
+              "note": "published-title similarity 0.08"
+            },
+            "saturation_risk": {
+              "value": -15,
+              "basis": "penalty",
+              "note": "1 published / 20 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "0 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -25,
+              "basis": "penalty",
+              "note": "75/100 source quality"
+            },
+            "weak_footage_risk": {
+              "value": -15,
+              "basis": "penalty",
+              "note": "archival stills available"
+            }
+          },
+          "selectedHook": {
+            "family": "visual_first_reveal",
+            "spoken": "Shortly after take-off, a new military transport crashed near Seville.",
+            "score": 76
+          },
+          "rejectionReasons": [
+            "VideoPotential 81 ≥ 72",
+            "not A: hook 76 < 78"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "gol-1907-2006",
+          "slug": "gol-1907-2006",
+          "topic": "A Business Jet's Collision Warning Was Switched Off",
+          "cluster": "aviation-failures",
+          "bucket": "B",
+          "viralScore": 75,
+          "videoPotentialScore": 82,
+          "selectionScore": 76,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 93,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 75,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 65,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 75,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 80,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 82,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 92,
+              "basis": "derived",
+              "note": "4 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 86,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 93,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 92,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 53,
+              "basis": "learned",
+              "note": "6 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 69,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 85,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": -10,
+              "basis": "penalty",
+              "note": "published-title similarity 0.10"
+            },
+            "saturation_risk": {
+              "value": -34,
+              "basis": "penalty",
+              "note": "6 published / 53 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "1 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "78/100 source quality"
+            },
+            "weak_footage_risk": {
+              "value": -15,
+              "basis": "penalty",
+              "note": "archival stills available"
+            }
+          },
+          "selectedHook": {
+            "family": "hidden_cause",
+            "spoken": "Controllers failed to catch it.",
+            "score": 77
+          },
+          "rejectionReasons": [
+            "VideoPotential 82 ≥ 72",
+            "not A: hook 77 < 78"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "seattle-kingdome-tiles-1994",
+          "slug": "seattle-kingdome-tiles-1994",
+          "topic": "The Stadium Roof Tiles That Fell Before a Game",
+          "cluster": "structural-failures",
+          "bucket": "B",
+          "viralScore": 75,
+          "videoPotentialScore": 80,
+          "selectionScore": 76,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 98,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 60,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 80,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 82,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 92,
+              "basis": "derived",
+              "note": "4 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 25,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 89,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 81,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 76,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 55,
+              "basis": "learned",
+              "note": "2 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 68,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 85,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 75,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "no published-title collision"
+            },
+            "saturation_risk": {
+              "value": -33,
+              "basis": "penalty",
+              "note": "2 published / 18 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "0 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -25,
+              "basis": "penalty",
+              "note": "75/100 source quality"
+            },
+            "weak_footage_risk": {
+              "value": -15,
+              "basis": "penalty",
+              "note": "archival stills available"
+            }
+          },
+          "selectedHook": {
+            "family": "hidden_cause",
+            "spoken": "Suddenly, tiles crashed into the empty seats below.",
+            "score": 76
+          },
+          "rejectionReasons": [
+            "VideoPotential 80 ≥ 72",
+            "not A: hook 76 < 78"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "sts-27-atlantis-1988",
+          "slug": "sts-27-atlantis-1988",
+          "topic": "The Shuttle That Survived Heat-Shield Damage — Years Before Columbia",
+          "cluster": "spaceflight-disasters",
+          "bucket": "B",
+          "viralScore": 75,
+          "videoPotentialScore": 79,
+          "selectionScore": 76,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 79,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 50,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 70,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 75,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 80,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 82,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 92,
+              "basis": "derived",
+              "note": "4 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 74,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 88,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 86,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 61,
+              "basis": "learned",
+              "note": "3 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 74,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 85,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "no published-title collision"
+            },
+            "saturation_risk": {
+              "value": -29,
+              "basis": "penalty",
+              "note": "3 published / 31 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "0 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "78/100 source quality"
+            },
+            "weak_footage_risk": {
+              "value": -15,
+              "basis": "penalty",
+              "note": "archival stills available"
+            }
+          },
+          "selectedHook": {
+            "family": "shocking_consequence",
+            "spoken": "Space Shuttle Atlantis on STS-27 returned with severe heat-shield damage.",
+            "score": 82
+          },
+          "rejectionReasons": [
+            "VideoPotential 79 ≥ 72"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "starliner-oft-2019",
+          "slug": "starliner-oft-2019",
+          "topic": "A Clock Set Wrong Sent Starliner Into the Wrong Orbit",
+          "cluster": "software-and-control-failures",
+          "bucket": "B",
+          "viralScore": 75,
+          "videoPotentialScore": 77,
+          "selectionScore": 75,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 98,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 31,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 80,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 82,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 92,
+              "basis": "derived",
+              "note": "4 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 25,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 89,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 81,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 60,
+              "basis": "learned",
+              "note": "1 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.02 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 70,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 71,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 85,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "no published-title collision"
+            },
+            "saturation_risk": {
+              "value": -15,
+              "basis": "penalty",
+              "note": "1 published / 20 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "0 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "78/100 source quality"
+            },
+            "weak_footage_risk": {
+              "value": -15,
+              "basis": "penalty",
+              "note": "archival stills available"
+            }
+          },
+          "selectedHook": {
+            "family": "shocking_consequence",
+            "spoken": "BURNS FUEL TOO EARLY.",
+            "score": 79
+          },
+          "rejectionReasons": [
+            "VideoPotential 77 ≥ 72"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "apollo-1-1967",
+          "slug": "apollo-1-1967",
+          "topic": "Apollo 1: The Fire That Happened on the Ground",
+          "cluster": "spaceflight-disasters",
+          "bucket": "C",
+          "viralScore": 80,
+          "videoPotentialScore": 87,
+          "selectionScore": 81,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 98,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 78,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 100,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 95,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 100,
+              "basis": "derived",
+              "note": "5 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 100,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 61,
+              "basis": "learned",
+              "note": "3 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 84,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 100,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 41,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": -14,
+              "basis": "penalty",
+              "note": "published-title similarity 0.14"
+            },
+            "saturation_risk": {
+              "value": -29,
+              "basis": "penalty",
+              "note": "3 published / 31 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "0 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -59,
+              "basis": "penalty",
+              "note": "no primary/authoritative source; only tertiary or unclassified sources"
+            },
+            "weak_footage_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "archival film available"
+            }
+          },
+          "selectedHook": {
+            "family": "shocking_consequence",
+            "spoken": "Apollo 1 burned during a ground test, killing three astronauts.",
+            "score": 84
+          },
+          "rejectionReasons": [
+            "VideoPotential 87 in experimental band 58–71",
+            "sources 41 < 62"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "munich-1958",
+          "slug": "munich-1958",
+          "topic": "Munich 1958: The Slush That Brought Down Manchester United's Plane",
+          "cluster": "aviation-failures",
+          "bucket": "C",
+          "viralScore": 78,
+          "videoPotentialScore": 85,
+          "selectionScore": 79,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 98,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 70,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 100,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 95,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 100,
+              "basis": "derived",
+              "note": "5 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 89,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 88,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 53,
+              "basis": "learned",
+              "note": "6 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 79,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 100,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 41,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "no published-title collision"
+            },
+            "saturation_risk": {
+              "value": -34,
+              "basis": "penalty",
+              "note": "6 published / 53 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "1 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -59,
+              "basis": "penalty",
+              "note": "no primary/authoritative source; only tertiary or unclassified sources"
+            },
+            "weak_footage_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "archival film available"
+            }
+          },
+          "selectedHook": {
+            "family": "shocking_consequence",
+            "spoken": "The Munich air disaster failed to take off, killing 23.",
+            "score": 79
+          },
+          "rejectionReasons": [
+            "VideoPotential 85 in experimental band 58–71",
+            "sources 41 < 62"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "skylab-1973",
+          "slug": "skylab-1973",
+          "topic": "How Skylab Lost Its Heat Shield 63 Seconds After Launch",
+          "cluster": "spaceflight-disasters",
+          "bucket": "C",
+          "viralScore": 78,
+          "videoPotentialScore": 84,
+          "selectionScore": 79,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 98,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 68,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 100,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 95,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 100,
+              "basis": "derived",
+              "note": "5 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 84,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 100,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 61,
+              "basis": "learned",
+              "note": "3 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 69,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 100,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 41,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": -18,
+              "basis": "penalty",
+              "note": "published-title similarity 0.18"
+            },
+            "saturation_risk": {
+              "value": -29,
+              "basis": "penalty",
+              "note": "3 published / 31 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "0 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -59,
+              "basis": "penalty",
+              "note": "no primary/authoritative source; only tertiary or unclassified sources"
+            },
+            "weak_footage_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "archival film available"
+            }
+          },
+          "selectedHook": {
+            "family": "impossible_sounding_fact",
+            "spoken": "Without it, the station baked at over 120 degrees inside.",
+            "score": 77
+          },
+          "rejectionReasons": [
+            "VideoPotential 84 in experimental band 58–71",
+            "sources 41 < 62"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "castle-bravo-1954",
+          "slug": "castle-bravo-1954",
+          "topic": "Castle Bravo: The Bomb That Came Out 2.5 Times Too Big",
+          "cluster": "nuclear-accidents",
+          "bucket": "C",
+          "viralScore": 77,
+          "videoPotentialScore": 84,
+          "selectionScore": 78,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 98,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 70,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 100,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 95,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 100,
+              "basis": "derived",
+              "note": "5 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 93,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 87,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 76,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 57,
+              "basis": "learned",
+              "note": "3 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 83,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 100,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 41,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": -8,
+              "basis": "penalty",
+              "note": "published-title similarity 0.08"
+            },
+            "saturation_risk": {
+              "value": -75,
+              "basis": "penalty",
+              "note": "3 published / 12 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "0 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -59,
+              "basis": "penalty",
+              "note": "no primary/authoritative source; only tertiary or unclassified sources"
+            },
+            "weak_footage_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "archival film available"
+            }
+          },
+          "selectedHook": {
+            "family": "shocking_consequence",
+            "spoken": "Castle Bravo yielded 15 megatons instead of 6.",
+            "score": 83
+          },
+          "rejectionReasons": [
+            "VideoPotential 84 in experimental band 58–71",
+            "sources 41 < 62"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "vanguard-1957",
+          "slug": "vanguard-1957",
+          "topic": "Flopnik: Why America's Answer to Sputnik Failed Twice",
+          "cluster": "spaceflight-disasters",
+          "bucket": "C",
+          "viralScore": 77,
+          "videoPotentialScore": 83,
+          "selectionScore": 78,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 98,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 40,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 100,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 95,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 100,
+              "basis": "derived",
+              "note": "5 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 86,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 61,
+              "basis": "learned",
+              "note": "3 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 76,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 100,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 41,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": -13,
+              "basis": "penalty",
+              "note": "published-title similarity 0.13"
+            },
+            "saturation_risk": {
+              "value": -29,
+              "basis": "penalty",
+              "note": "3 published / 31 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "0 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -59,
+              "basis": "penalty",
+              "note": "no primary/authoritative source; only tertiary or unclassified sources"
+            },
+            "weak_footage_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "archival film available"
+            }
+          },
+          "selectedHook": {
+            "family": "shocking_consequence",
+            "spoken": "Vanguard wasn't a failed program.",
+            "score": 84
+          },
+          "rejectionReasons": [
+            "VideoPotential 83 in experimental band 58–71",
+            "sources 41 < 62"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "boston-molasses-1919",
+          "slug": "boston-molasses-1919",
+          "topic": "The Molasses Tank That Killed 21 People",
+          "cluster": "structural-failures",
+          "bucket": "C",
+          "viralScore": 75,
+          "videoPotentialScore": 84,
+          "selectionScore": 77,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 91,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 74,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 80,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 78,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 80,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 82,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 100,
+              "basis": "derived",
+              "note": "5 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 100,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 55,
+              "basis": "learned",
+              "note": "2 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 75,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 85,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 41,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": -13,
+              "basis": "penalty",
+              "note": "published-title similarity 0.13"
+            },
+            "saturation_risk": {
+              "value": -33,
+              "basis": "penalty",
+              "note": "2 published / 18 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "0 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -59,
+              "basis": "penalty",
+              "note": "no primary/authoritative source; only tertiary or unclassified sources"
+            },
+            "weak_footage_risk": {
+              "value": -15,
+              "basis": "penalty",
+              "note": "archival stills available"
+            }
+          },
+          "selectedHook": {
+            "family": "shocking_consequence",
+            "spoken": "The Boston molasses flood burst and killed 21 people.",
+            "score": 83
+          },
+          "rejectionReasons": [
+            "VideoPotential 84 in experimental band 58–71",
+            "sources 41 < 62"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "controlled-impact-1984",
+          "slug": "controlled-impact-1984",
+          "topic": "NASA Crashed a Boeing 720 on Purpose — Then It Exploded",
+          "cluster": "aviation-failures",
+          "bucket": "C",
+          "viralScore": 76,
+          "videoPotentialScore": 83,
+          "selectionScore": 77,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 98,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 43,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 100,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 95,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 100,
+              "basis": "derived",
+              "note": "5 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 86,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 53,
+              "basis": "learned",
+              "note": "6 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 75,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 100,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 41,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": -10,
+              "basis": "penalty",
+              "note": "published-title similarity 0.10"
+            },
+            "saturation_risk": {
+              "value": -34,
+              "basis": "penalty",
+              "note": "6 published / 53 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "1 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -59,
+              "basis": "penalty",
+              "note": "no primary/authoritative source; only tertiary or unclassified sources"
+            },
+            "weak_footage_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "archival film available"
+            }
+          },
+          "selectedHook": {
+            "family": "visual_first_reveal",
+            "spoken": "NASA crashed a real four-engine jetliner on purpose.",
+            "score": 83
+          },
+          "rejectionReasons": [
+            "VideoPotential 83 in experimental band 58–71",
+            "sources 41 < 62"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "new-london-school-1937",
+          "slug": "new-london-school-1937",
+          "topic": "The New London School Explosion That Gave Gas Its Smell",
+          "cluster": "fire-and-explosions",
+          "bucket": "C",
+          "viralScore": 75,
+          "videoPotentialScore": 83,
+          "selectionScore": 77,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 91,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 58,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 80,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 100,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 95,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 100,
+              "basis": "derived",
+              "note": "5 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 83,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 88,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 39,
+              "basis": "learned",
+              "note": "3 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 71,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 100,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 41,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": -10,
+              "basis": "penalty",
+              "note": "published-title similarity 0.10"
+            },
+            "saturation_risk": {
+              "value": -24,
+              "basis": "penalty",
+              "note": "3 published / 37 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "1 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -59,
+              "basis": "penalty",
+              "note": "no primary/authoritative source; only tertiary or unclassified sources"
+            },
+            "weak_footage_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "archival film available"
+            }
+          },
+          "selectedHook": {
+            "family": "shocking_consequence",
+            "spoken": "It collapsed with hundreds of children inside.",
+            "score": 79
+          },
+          "rejectionReasons": [
+            "VideoPotential 83 in experimental band 58–71",
+            "sources 41 < 62"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        },
+        {
+          "topicId": "b2-guam-2008",
+          "slug": "b2-guam-2008",
+          "topic": "How Water Destroyed a $1.4 Billion Stealth Bomber",
+          "cluster": "aviation-failures",
+          "bucket": "C",
+          "viralScore": 76,
+          "videoPotentialScore": 82,
+          "selectionScore": 77,
+          "viralComponents": {
+            "curiosity_gap": {
+              "value": 98,
+              "basis": "derived"
+            },
+            "immediate_stakes": {
+              "value": 94,
+              "basis": "derived"
+            },
+            "human_consequence": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "recognizability": {
+              "value": 52,
+              "basis": "measured"
+            },
+            "surprise": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "visual_potential": {
+              "value": 90,
+              "basis": "derived"
+            },
+            "archival_footage_potential": {
+              "value": 100,
+              "basis": "animation-potential"
+            },
+            "first_frame_potential": {
+              "value": 95,
+              "basis": "animation-potential"
+            },
+            "title_potential": {
+              "value": 100,
+              "basis": "derived",
+              "note": "5 source-backed title seeds"
+            },
+            "emotional_tension": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "contradiction": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "unexpected_cause": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "numerical_anomaly": {
+              "value": 95,
+              "basis": "derived"
+            },
+            "didnt_know_factor": {
+              "value": 86,
+              "basis": "derived"
+            },
+            "shareability": {
+              "value": 97,
+              "basis": "derived"
+            },
+            "channel_fit": {
+              "value": 70,
+              "basis": "derived"
+            },
+            "historical_similarity": {
+              "value": 53,
+              "basis": "learned",
+              "note": "6 same-cluster upload(s), breakout rate 0"
+            },
+            "subscriber_conversion_potential": {
+              "value": 50,
+              "basis": "learned",
+              "note": "0.00 subscribers / 1,000 views in this topic family"
+            },
+            "audience_breadth": {
+              "value": 85,
+              "basis": "derived"
+            },
+            "hook_potential": {
+              "value": 82,
+              "basis": "derived"
+            },
+            "visual_availability": {
+              "value": 100,
+              "basis": "inventory-signal"
+            },
+            "research_confidence": {
+              "value": 41,
+              "basis": "derived"
+            },
+            "duplicate_risk": {
+              "value": -13,
+              "basis": "penalty",
+              "note": "published-title similarity 0.13"
+            },
+            "saturation_risk": {
+              "value": -34,
+              "basis": "penalty",
+              "note": "6 published / 53 inventory in cluster"
+            },
+            "recent_fatigue_risk": {
+              "value": -22,
+              "basis": "penalty",
+              "note": "1 same-family upload(s) in the last 30 days"
+            },
+            "source_confidence_risk": {
+              "value": -59,
+              "basis": "penalty",
+              "note": "no primary/authoritative source; only tertiary or unclassified sources"
+            },
+            "weak_footage_risk": {
+              "value": 0,
+              "basis": "penalty",
+              "note": "archival film available"
+            }
+          },
+          "selectedHook": {
+            "family": "shocking_consequence",
+            "spoken": "The B-2 Spirit of Kansas crashed on takeoff.",
+            "score": 82
+          },
+          "rejectionReasons": [
+            "VideoPotential 82 in experimental band 58–71",
+            "sources 41 < 62"
+          ],
+          "competitor": {
+            "demand": null,
+            "saturation": null,
+            "adjustment": 0,
+            "snapshot": null
+          }
+        }
+      ]
+    },
+    "selected": {
+      "topicId": "american-191-1979",
+      "slug": "american-191-1979",
+      "topic": "The Forklift Shortcut That Tore an Engine Off a DC-10",
+      "cluster": "aviation-failures",
+      "bucket": "A",
+      "viralScore": 75,
+      "videoPotentialScore": 84,
+      "selectionScore": 77,
+      "viralComponents": {
+        "curiosity_gap": {
+          "value": 84,
+          "basis": "derived"
+        },
+        "immediate_stakes": {
+          "value": 94,
+          "basis": "derived"
+        },
+        "human_consequence": {
+          "value": 85,
+          "basis": "derived"
+        },
+        "recognizability": {
+          "value": 77,
+          "basis": "measured"
+        },
+        "surprise": {
+          "value": 70,
+          "basis": "derived"
+        },
+        "visual_potential": {
+          "value": 78,
+          "basis": "derived"
+        },
+        "archival_footage_potential": {
+          "value": 80,
+          "basis": "animation-potential"
+        },
+        "first_frame_potential": {
+          "value": 82,
+          "basis": "animation-potential"
+        },
+        "title_potential": {
+          "value": 92,
+          "basis": "derived",
+          "note": "4 source-backed title seeds"
+        },
+        "emotional_tension": {
+          "value": 97,
+          "basis": "derived"
+        },
+        "contradiction": {
+          "value": 85,
+          "basis": "derived"
+        },
+        "unexpected_cause": {
+          "value": 82,
+          "basis": "derived"
+        },
+        "numerical_anomaly": {
+          "value": 95,
+          "basis": "derived"
+        },
+        "didnt_know_factor": {
+          "value": 79,
+          "basis": "derived"
+        },
+        "shareability": {
+          "value": 92,
+          "basis": "derived"
+        },
+        "channel_fit": {
+          "value": 94,
+          "basis": "derived"
+        },
+        "historical_similarity": {
+          "value": 53,
+          "basis": "learned",
+          "note": "6 same-cluster upload(s), breakout rate 0"
+        },
+        "subscriber_conversion_potential": {
+          "value": 50,
+          "basis": "learned",
+          "note": "0.00 subscribers / 1,000 views in this topic family"
+        },
+        "audience_breadth": {
+          "value": 85,
+          "basis": "derived"
+        },
+        "hook_potential": {
+          "value": 71,
+          "basis": "derived"
+        },
+        "visual_availability": {
+          "value": 85,
+          "basis": "inventory-signal"
+        },
+        "research_confidence": {
+          "value": 78,
+          "basis": "derived"
+        },
+        "duplicate_risk": {
+          "value": -11,
+          "basis": "penalty",
+          "note": "published-title similarity 0.11"
+        },
+        "saturation_risk": {
+          "value": -34,
+          "basis": "penalty",
+          "note": "6 published / 53 inventory in cluster"
+        },
+        "recent_fatigue_risk": {
+          "value": -22,
+          "basis": "penalty",
+          "note": "1 same-family upload(s) in the last 30 days"
+        },
+        "source_confidence_risk": {
+          "value": -22,
+          "basis": "penalty",
+          "note": "78/100 source quality"
+        },
+        "weak_footage_risk": {
+          "value": -15,
+          "basis": "penalty",
+          "note": "archival stills available"
+        }
+      },
+      "selectedHook": {
+        "family": "shocking_consequence",
+        "spoken": "PYLON FAILS AT TAKE-OFF.",
+        "score": 79
+      },
+      "rejectionReasons": [
+        "VideoPotential 84 ≥ 80",
+        "hook 79",
+        "sources 78"
+      ],
+      "competitor": {
+        "demand": null,
+        "saturation": null,
+        "adjustment": 0,
+        "snapshot": null
+      }
+    },
+    "reason": "EXPLOIT (0.75): best A topic by SelectionScore"
+  },
   "hooks": {
     "selected": {
       "family": "shocking_consequence",
@@ -997,59 +4309,91 @@
   },
   "titles": {
     "selected": {
-      "title": "The Hidden Flaw Inside American 191",
-      "source": "hidden-flaw",
-      "pattern": "statement",
+      "title": "American 191: What Failed First",
+      "source": "failed-first",
+      "pattern": "label-colon",
       "scores": {
         "clarity": 100,
         "curiosity": 76,
         "specificity": 92,
         "truthfulness": 100,
-        "searchIntent": 75,
+        "searchIntent": 83,
         "channelIdentity": 62,
-        "ctrPotential": 89,
-        "novelty": 85,
+        "ctrPotential": 97,
+        "novelty": 73,
         "evergreenPotential": 85,
-        "consequence": 57,
+        "consequence": 95,
         "compactness": 100,
         "recognizability": 98,
-        "nonRedundancy": 85,
+        "nonRedundancy": 73,
         "factualIntegrity": 100,
         "historicalPerformanceSimilarity": 50,
         "patternFreshness": 100
       },
-      "total": 86,
+      "total": 88,
       "patternPenalty": 0,
       "templateNaturalnessPenalty": 0,
       "genericTemplatePenalty": 0,
-      "adjustedTotal": 86,
+      "adjustedTotal": 88,
       "unsupportedWords": [],
       "misleading": false,
       "grammar": [],
       "ungrammatical": false
     },
-    "selectedScore": 86,
+    "selectedScore": 88,
     "count": 23,
     "meetsMinimum": true,
     "candidates": [
       {
-        "title": "The Hidden Flaw Inside American 191",
-        "source": "hidden-flaw",
-        "pattern": "statement",
+        "title": "American 191: What Failed First",
+        "source": "failed-first",
+        "pattern": "label-colon",
         "scores": {
           "clarity": 100,
           "curiosity": 76,
           "specificity": 92,
           "truthfulness": 100,
-          "searchIntent": 75,
+          "searchIntent": 83,
           "channelIdentity": 62,
-          "ctrPotential": 89,
-          "novelty": 85,
+          "ctrPotential": 97,
+          "novelty": 73,
           "evergreenPotential": 85,
-          "consequence": 57,
+          "consequence": 95,
           "compactness": 100,
           "recognizability": 98,
-          "nonRedundancy": 85,
+          "nonRedundancy": 73,
+          "factualIntegrity": 100,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 100
+        },
+        "total": 88,
+        "patternPenalty": 0,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 88,
+        "unsupportedWords": [],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
+        "title": "How American 191 Really Failed",
+        "source": "how-really",
+        "pattern": "how",
+        "scores": {
+          "clarity": 100,
+          "curiosity": 58,
+          "specificity": 92,
+          "truthfulness": 100,
+          "searchIntent": 95,
+          "channelIdentity": 62,
+          "ctrPotential": 85,
+          "novelty": 68,
+          "evergreenPotential": 85,
+          "consequence": 95,
+          "compactness": 100,
+          "recognizability": 98,
+          "nonRedundancy": 68,
           "factualIntegrity": 100,
           "historicalPerformanceSimilarity": 50,
           "patternFreshness": 100
@@ -1076,12 +4420,12 @@
           "searchIntent": 83,
           "channelIdentity": 74,
           "ctrPotential": 85,
-          "novelty": 66,
+          "novelty": 60,
           "evergreenPotential": 85,
           "consequence": 95,
           "compactness": 100,
           "recognizability": 98,
-          "nonRedundancy": 66,
+          "nonRedundancy": 60,
           "factualIntegrity": 100,
           "historicalPerformanceSimilarity": 50,
           "patternFreshness": 100
@@ -1092,202 +4436,6 @@
         "genericTemplatePenalty": 0,
         "adjustedTotal": 85,
         "unsupportedWords": [],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
-        "title": "What Really Happened to American 191",
-        "source": "what-really",
-        "pattern": "statement",
-        "scores": {
-          "clarity": 100,
-          "curiosity": 58,
-          "specificity": 92,
-          "truthfulness": 100,
-          "searchIntent": 87,
-          "channelIdentity": 50,
-          "ctrPotential": 77,
-          "novelty": 87,
-          "evergreenPotential": 85,
-          "consequence": 57,
-          "compactness": 100,
-          "recognizability": 98,
-          "nonRedundancy": 87,
-          "factualIntegrity": 100,
-          "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 100
-        },
-        "total": 84,
-        "patternPenalty": 0,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 84,
-        "unsupportedWords": [],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
-        "title": "American 191: What Failed First",
-        "source": "failed-first",
-        "pattern": "label-colon",
-        "scores": {
-          "clarity": 100,
-          "curiosity": 76,
-          "specificity": 92,
-          "truthfulness": 100,
-          "searchIntent": 83,
-          "channelIdentity": 62,
-          "ctrPotential": 97,
-          "novelty": 73,
-          "evergreenPotential": 85,
-          "consequence": 95,
-          "compactness": 100,
-          "recognizability": 98,
-          "nonRedundancy": 73,
-          "factualIntegrity": 100,
-          "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 70
-        },
-        "total": 88,
-        "patternPenalty": 4,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 84,
-        "unsupportedWords": [],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
-        "title": "The Trigger Behind American 191",
-        "source": "trigger",
-        "pattern": "statement",
-        "scores": {
-          "clarity": 100,
-          "curiosity": 58,
-          "specificity": 92,
-          "truthfulness": 85,
-          "searchIntent": 83,
-          "channelIdentity": 50,
-          "ctrPotential": 77,
-          "novelty": 100,
-          "evergreenPotential": 85,
-          "consequence": 57,
-          "compactness": 100,
-          "recognizability": 98,
-          "nonRedundancy": 100,
-          "factualIntegrity": 85,
-          "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 100
-        },
-        "total": 82,
-        "patternPenalty": 0,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 82,
-        "unsupportedWords": [
-          "trigger"
-        ],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
-        "title": "What Engineers Changed After American 191",
-        "source": "lesson",
-        "pattern": "statement",
-        "scores": {
-          "clarity": 100,
-          "curiosity": 58,
-          "specificity": 92,
-          "truthfulness": 100,
-          "searchIntent": 87,
-          "channelIdentity": 62,
-          "ctrPotential": 77,
-          "novelty": 68,
-          "evergreenPotential": 85,
-          "consequence": 57,
-          "compactness": 100,
-          "recognizability": 98,
-          "nonRedundancy": 68,
-          "factualIntegrity": 100,
-          "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 100
-        },
-        "total": 82,
-        "patternPenalty": 0,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 82,
-        "unsupportedWords": [],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
-        "title": "How American 191 Really Failed",
-        "source": "how-really",
-        "pattern": "how",
-        "scores": {
-          "clarity": 100,
-          "curiosity": 58,
-          "specificity": 92,
-          "truthfulness": 100,
-          "searchIntent": 95,
-          "channelIdentity": 62,
-          "ctrPotential": 85,
-          "novelty": 68,
-          "evergreenPotential": 85,
-          "consequence": 95,
-          "compactness": 100,
-          "recognizability": 98,
-          "nonRedundancy": 68,
-          "factualIntegrity": 100,
-          "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 70
-        },
-        "total": 86,
-        "patternPenalty": 4,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 82,
-        "unsupportedWords": [],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
-        "title": "The First Crack in American 191",
-        "source": "first-crack",
-        "pattern": "statement",
-        "scores": {
-          "clarity": 100,
-          "curiosity": 58,
-          "specificity": 92,
-          "truthfulness": 85,
-          "searchIntent": 83,
-          "channelIdentity": 62,
-          "ctrPotential": 77,
-          "novelty": 89,
-          "evergreenPotential": 85,
-          "consequence": 57,
-          "compactness": 100,
-          "recognizability": 98,
-          "nonRedundancy": 89,
-          "factualIntegrity": 85,
-          "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 100
-        },
-        "total": 81,
-        "patternPenalty": 0,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 81,
-        "unsupportedWords": [
-          "crack"
-        ],
         "misleading": false,
         "grammar": [],
         "ungrammatical": false
@@ -1304,21 +4452,21 @@
           "searchIntent": 83,
           "channelIdentity": 62,
           "ctrPotential": 65,
-          "novelty": 91,
+          "novelty": 90,
           "evergreenPotential": 85,
           "consequence": 95,
           "compactness": 100,
           "recognizability": 98,
-          "nonRedundancy": 91,
+          "nonRedundancy": 90,
           "factualIntegrity": 100,
           "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 70
+          "patternFreshness": 100
         },
         "total": 85,
-        "patternPenalty": 4,
+        "patternPenalty": 0,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 81,
+        "adjustedTotal": 85,
         "unsupportedWords": [],
         "misleading": false,
         "grammar": [],
@@ -1336,21 +4484,21 @@
           "searchIntent": 83,
           "channelIdentity": 62,
           "ctrPotential": 73,
-          "novelty": 90,
+          "novelty": 89,
           "evergreenPotential": 85,
           "consequence": 95,
           "compactness": 100,
           "recognizability": 98,
-          "nonRedundancy": 90,
+          "nonRedundancy": 89,
           "factualIntegrity": 100,
           "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 70
+          "patternFreshness": 100
         },
         "total": 85,
-        "patternPenalty": 4,
+        "patternPenalty": 0,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 81,
+        "adjustedTotal": 85,
         "unsupportedWords": [],
         "misleading": false,
         "grammar": [],
@@ -1376,13 +4524,13 @@
           "nonRedundancy": 90,
           "factualIntegrity": 85,
           "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 70
+          "patternFreshness": 100
         },
         "total": 84,
-        "patternPenalty": 4,
+        "patternPenalty": 0,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 80,
+        "adjustedTotal": 84,
         "unsupportedWords": [
           "disaster"
         ],
@@ -1391,69 +4539,34 @@
         "ungrammatical": false
       },
       {
-        "title": "What Everyone Gets Wrong About American 191",
-        "source": "misconception",
-        "pattern": "statement",
-        "scores": {
-          "clarity": 100,
-          "curiosity": 58,
-          "specificity": 92,
-          "truthfulness": 70,
-          "searchIntent": 87,
-          "channelIdentity": 50,
-          "ctrPotential": 77,
-          "novelty": 100,
-          "evergreenPotential": 85,
-          "consequence": 57,
-          "compactness": 100,
-          "recognizability": 98,
-          "nonRedundancy": 100,
-          "factualIntegrity": 70,
-          "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 100
-        },
-        "total": 79,
-        "patternPenalty": 0,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 79,
-        "unsupportedWords": [
-          "gets",
-          "wrong"
-        ],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
-        "title": "American 191 Explained in One Chain Reaction",
-        "source": "one-chain",
-        "pattern": "statement",
+        "title": "ENGINE TORE OFF: The Detail That Doomed American 191",
+        "source": "number-led",
+        "pattern": "label-colon",
         "scores": {
           "clarity": 100,
           "curiosity": 40,
           "specificity": 92,
           "truthfulness": 85,
-          "searchIntent": 83,
+          "searchIntent": 75,
           "channelIdentity": 62,
-          "ctrPotential": 65,
-          "novelty": 91,
+          "ctrPotential": 73,
+          "novelty": 92,
           "evergreenPotential": 85,
-          "consequence": 57,
+          "consequence": 95,
           "compactness": 100,
           "recognizability": 98,
-          "nonRedundancy": 91,
+          "nonRedundancy": 92,
           "factualIntegrity": 85,
           "historicalPerformanceSimilarity": 50,
           "patternFreshness": 100
         },
-        "total": 79,
+        "total": 82,
         "patternPenalty": 0,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 79,
+        "adjustedTotal": 82,
         "unsupportedWords": [
-          "reaction"
+          "doomed"
         ],
         "misleading": false,
         "grammar": [],
@@ -1482,79 +4595,11 @@
           "patternFreshness": 70
         },
         "total": 85,
-        "patternPenalty": 7,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 78,
-        "unsupportedWords": [],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
-        "title": "ENGINE TORE OFF: The Detail That Doomed American 191",
-        "source": "number-led",
-        "pattern": "label-colon",
-        "scores": {
-          "clarity": 100,
-          "curiosity": 40,
-          "specificity": 92,
-          "truthfulness": 85,
-          "searchIntent": 75,
-          "channelIdentity": 62,
-          "ctrPotential": 73,
-          "novelty": 92,
-          "evergreenPotential": 85,
-          "consequence": 95,
-          "compactness": 100,
-          "recognizability": 98,
-          "nonRedundancy": 92,
-          "factualIntegrity": 85,
-          "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 70
-        },
-        "total": 82,
         "patternPenalty": 4,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 78,
-        "unsupportedWords": [
-          "doomed"
-        ],
-        "misleading": false,
-        "grammar": [],
-        "ungrammatical": false
-      },
-      {
-        "title": "The Seconds That Decided American 191",
-        "source": "seconds",
-        "pattern": "the-x-that",
-        "scores": {
-          "clarity": 100,
-          "curiosity": 40,
-          "specificity": 92,
-          "truthfulness": 85,
-          "searchIntent": 75,
-          "channelIdentity": 50,
-          "ctrPotential": 65,
-          "novelty": 91,
-          "evergreenPotential": 85,
-          "consequence": 57,
-          "compactness": 100,
-          "recognizability": 98,
-          "nonRedundancy": 91,
-          "factualIntegrity": 85,
-          "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 100
-        },
-        "total": 78,
-        "patternPenalty": 0,
-        "templateNaturalnessPenalty": 0,
-        "genericTemplatePenalty": 0,
-        "adjustedTotal": 78,
-        "unsupportedWords": [
-          "decided"
-        ],
+        "adjustedTotal": 81,
+        "unsupportedWords": [],
         "misleading": false,
         "grammar": [],
         "ungrammatical": false
@@ -1582,6 +4627,38 @@
           "patternFreshness": 70
         },
         "total": 84,
+        "patternPenalty": 4,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 80,
+        "unsupportedWords": [],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
+        "title": "What Really Happened to American 191",
+        "source": "what-really",
+        "pattern": "statement",
+        "scores": {
+          "clarity": 100,
+          "curiosity": 58,
+          "specificity": 92,
+          "truthfulness": 100,
+          "searchIntent": 87,
+          "channelIdentity": 50,
+          "ctrPotential": 77,
+          "novelty": 87,
+          "evergreenPotential": 85,
+          "consequence": 57,
+          "compactness": 100,
+          "recognizability": 98,
+          "nonRedundancy": 87,
+          "factualIntegrity": 100,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 70
+        },
+        "total": 84,
         "patternPenalty": 7,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
@@ -1592,64 +4669,98 @@
         "ungrammatical": false
       },
       {
-        "title": "The Forklift Shortcut That Tore an Engine Off a DC-10",
-        "source": "editorial",
-        "pattern": "the-x-that",
+        "title": "The Hidden Flaw Inside American 191",
+        "source": "hidden-flaw",
+        "pattern": "statement",
         "scores": {
           "clarity": 100,
-          "curiosity": 40,
-          "specificity": 62,
+          "curiosity": 76,
+          "specificity": 92,
           "truthfulness": 100,
-          "searchIntent": 30,
-          "channelIdentity": 72,
-          "ctrPotential": 55,
-          "novelty": 91,
-          "evergreenPotential": 75,
+          "searchIntent": 75,
+          "channelIdentity": 62,
+          "ctrPotential": 89,
+          "novelty": 66,
+          "evergreenPotential": 85,
           "consequence": 57,
           "compactness": 100,
-          "recognizability": 56,
-          "nonRedundancy": 91,
+          "recognizability": 98,
+          "nonRedundancy": 66,
           "factualIntegrity": 100,
           "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 100
+          "patternFreshness": 70
         },
-        "total": 73,
-        "patternPenalty": 0,
+        "total": 84,
+        "patternPenalty": 7,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 73,
+        "adjustedTotal": 77,
         "unsupportedWords": [],
         "misleading": false,
         "grammar": [],
         "ungrammatical": false
       },
       {
-        "title": "The Maintenance Shortcut That Cracked a Pylon",
-        "source": "editorial",
-        "pattern": "the-x-that",
+        "title": "The Trigger Behind American 191",
+        "source": "trigger",
+        "pattern": "statement",
         "scores": {
           "clarity": 100,
-          "curiosity": 40,
-          "specificity": 47,
-          "truthfulness": 100,
-          "searchIntent": 30,
-          "channelIdentity": 72,
-          "ctrPotential": 45,
+          "curiosity": 58,
+          "specificity": 92,
+          "truthfulness": 85,
+          "searchIntent": 83,
+          "channelIdentity": 50,
+          "ctrPotential": 77,
           "novelty": 100,
-          "evergreenPotential": 75,
-          "consequence": 42,
+          "evergreenPotential": 85,
+          "consequence": 57,
           "compactness": 100,
-          "recognizability": 56,
+          "recognizability": 98,
           "nonRedundancy": 100,
-          "factualIntegrity": 100,
+          "factualIntegrity": 85,
           "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 100
+          "patternFreshness": 70
         },
-        "total": 71,
-        "patternPenalty": 0,
+        "total": 82,
+        "patternPenalty": 7,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 71,
+        "adjustedTotal": 75,
+        "unsupportedWords": [
+          "trigger"
+        ],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
+        "title": "What Engineers Changed After American 191",
+        "source": "lesson",
+        "pattern": "statement",
+        "scores": {
+          "clarity": 100,
+          "curiosity": 58,
+          "specificity": 92,
+          "truthfulness": 100,
+          "searchIntent": 87,
+          "channelIdentity": 62,
+          "ctrPotential": 77,
+          "novelty": 68,
+          "evergreenPotential": 85,
+          "consequence": 57,
+          "compactness": 100,
+          "recognizability": 98,
+          "nonRedundancy": 68,
+          "factualIntegrity": 100,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 70
+        },
+        "total": 82,
+        "patternPenalty": 7,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 75,
         "unsupportedWords": [],
         "misleading": false,
         "grammar": [],
@@ -1675,16 +4786,217 @@
           "nonRedundancy": 93,
           "factualIntegrity": 85,
           "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 70
+          "patternFreshness": 100
         },
         "total": 74,
-        "patternPenalty": 4,
+        "patternPenalty": 0,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 70,
+        "adjustedTotal": 74,
         "unsupportedWords": [
           "brought"
         ],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
+        "title": "The First Crack in American 191",
+        "source": "first-crack",
+        "pattern": "statement",
+        "scores": {
+          "clarity": 100,
+          "curiosity": 58,
+          "specificity": 92,
+          "truthfulness": 85,
+          "searchIntent": 83,
+          "channelIdentity": 62,
+          "ctrPotential": 77,
+          "novelty": 89,
+          "evergreenPotential": 85,
+          "consequence": 57,
+          "compactness": 100,
+          "recognizability": 98,
+          "nonRedundancy": 89,
+          "factualIntegrity": 85,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 70
+        },
+        "total": 81,
+        "patternPenalty": 7,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 74,
+        "unsupportedWords": [
+          "crack"
+        ],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
+        "title": "The Seconds That Decided American 191",
+        "source": "seconds",
+        "pattern": "the-x-that",
+        "scores": {
+          "clarity": 100,
+          "curiosity": 40,
+          "specificity": 92,
+          "truthfulness": 85,
+          "searchIntent": 75,
+          "channelIdentity": 50,
+          "ctrPotential": 65,
+          "novelty": 91,
+          "evergreenPotential": 85,
+          "consequence": 57,
+          "compactness": 100,
+          "recognizability": 98,
+          "nonRedundancy": 91,
+          "factualIntegrity": 85,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 70
+        },
+        "total": 78,
+        "patternPenalty": 4,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 74,
+        "unsupportedWords": [
+          "decided"
+        ],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
+        "title": "What Everyone Gets Wrong About American 191",
+        "source": "misconception",
+        "pattern": "statement",
+        "scores": {
+          "clarity": 100,
+          "curiosity": 58,
+          "specificity": 92,
+          "truthfulness": 70,
+          "searchIntent": 87,
+          "channelIdentity": 50,
+          "ctrPotential": 77,
+          "novelty": 100,
+          "evergreenPotential": 85,
+          "consequence": 57,
+          "compactness": 100,
+          "recognizability": 98,
+          "nonRedundancy": 100,
+          "factualIntegrity": 70,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 70
+        },
+        "total": 79,
+        "patternPenalty": 7,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 72,
+        "unsupportedWords": [
+          "gets",
+          "wrong"
+        ],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
+        "title": "American 191 Explained in One Chain Reaction",
+        "source": "one-chain",
+        "pattern": "statement",
+        "scores": {
+          "clarity": 100,
+          "curiosity": 40,
+          "specificity": 92,
+          "truthfulness": 85,
+          "searchIntent": 83,
+          "channelIdentity": 62,
+          "ctrPotential": 65,
+          "novelty": 90,
+          "evergreenPotential": 85,
+          "consequence": 57,
+          "compactness": 100,
+          "recognizability": 98,
+          "nonRedundancy": 90,
+          "factualIntegrity": 85,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 70
+        },
+        "total": 79,
+        "patternPenalty": 7,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 72,
+        "unsupportedWords": [
+          "reaction"
+        ],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
+        "title": "The Forklift Shortcut That Tore an Engine Off a DC-10",
+        "source": "editorial",
+        "pattern": "the-x-that",
+        "scores": {
+          "clarity": 100,
+          "curiosity": 40,
+          "specificity": 62,
+          "truthfulness": 100,
+          "searchIntent": 30,
+          "channelIdentity": 72,
+          "ctrPotential": 55,
+          "novelty": 91,
+          "evergreenPotential": 75,
+          "consequence": 57,
+          "compactness": 100,
+          "recognizability": 56,
+          "nonRedundancy": 91,
+          "factualIntegrity": 100,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 70
+        },
+        "total": 73,
+        "patternPenalty": 4,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 69,
+        "unsupportedWords": [],
+        "misleading": false,
+        "grammar": [],
+        "ungrammatical": false
+      },
+      {
+        "title": "The Maintenance Shortcut That Cracked a Pylon",
+        "source": "editorial",
+        "pattern": "the-x-that",
+        "scores": {
+          "clarity": 100,
+          "curiosity": 40,
+          "specificity": 47,
+          "truthfulness": 100,
+          "searchIntent": 30,
+          "channelIdentity": 72,
+          "ctrPotential": 45,
+          "novelty": 90,
+          "evergreenPotential": 75,
+          "consequence": 42,
+          "compactness": 100,
+          "recognizability": 56,
+          "nonRedundancy": 90,
+          "factualIntegrity": 100,
+          "historicalPerformanceSimilarity": 50,
+          "patternFreshness": 70
+        },
+        "total": 70,
+        "patternPenalty": 4,
+        "templateNaturalnessPenalty": 0,
+        "genericTemplatePenalty": 0,
+        "adjustedTotal": 66,
+        "unsupportedWords": [],
         "misleading": false,
         "grammar": [],
         "ungrammatical": false
@@ -1709,13 +5021,13 @@
           "nonRedundancy": 91,
           "factualIntegrity": 100,
           "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 100
+          "patternFreshness": 70
         },
         "total": 67,
-        "patternPenalty": 0,
+        "patternPenalty": 4,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 67,
+        "adjustedTotal": 63,
         "unsupportedWords": [],
         "misleading": false,
         "grammar": [],
@@ -1741,13 +5053,13 @@
           "nonRedundancy": 100,
           "factualIntegrity": 45,
           "historicalPerformanceSimilarity": 50,
-          "patternFreshness": 70
+          "patternFreshness": 100
         },
         "total": 75,
-        "patternPenalty": 4,
+        "patternPenalty": 0,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 71,
+        "adjustedTotal": 75,
         "unsupportedWords": [
           "failures"
         ],
@@ -1778,10 +5090,10 @@
           "patternFreshness": 70
         },
         "total": 72,
-        "patternPenalty": 7,
+        "patternPenalty": 4,
         "templateNaturalnessPenalty": 0,
         "genericTemplatePenalty": 0,
-        "adjustedTotal": 65,
+        "adjustedTotal": 68,
         "unsupportedWords": [
           "nobody",
           "saw",
@@ -1914,7 +5226,7 @@
       "viralPotential": 75,
       "shareability": 92,
       "hook": 79,
-      "title": 86,
+      "title": 88,
       "script": 77,
       "firstSeconds": 97,
       "factual": 100,
@@ -1982,11 +5294,11 @@
       },
       "archival_footage_potential": {
         "value": 80,
-        "basis": "inventory-signal"
+        "basis": "animation-potential"
       },
       "first_frame_potential": {
         "value": 82,
-        "basis": "derived"
+        "basis": "animation-potential"
       },
       "title_potential": {
         "value": 92,
@@ -2022,9 +5334,9 @@
         "basis": "derived"
       },
       "historical_similarity": {
-        "value": 58,
+        "value": 53,
         "basis": "learned",
-        "note": "2 same-cluster upload(s), breakout rate 0"
+        "note": "6 same-cluster upload(s), breakout rate 0"
       },
       "subscriber_conversion_potential": {
         "value": 50,
@@ -2053,14 +5365,14 @@
         "note": "published-title similarity 0.11"
       },
       "saturation_risk": {
-        "value": -11,
+        "value": -34,
         "basis": "penalty",
-        "note": "2 published / 53 inventory in cluster"
+        "note": "6 published / 53 inventory in cluster"
       },
       "recent_fatigue_risk": {
-        "value": -44,
+        "value": -22,
         "basis": "penalty",
-        "note": "2 same-family upload(s) in the last 30 days"
+        "note": "1 same-family upload(s) in the last 30 days"
       },
       "source_confidence_risk": {
         "value": -22,
@@ -2074,9 +5386,9 @@
       }
     },
     "storyStructure": "CONSEQUENCE>FAILURE>CAUSE>ESCALATION>ENGINEERING_REVEAL",
-    "titlePattern": "statement",
-    "selectedTitle": "The Hidden Flaw Inside American 191",
-    "titleScore": 86,
+    "titlePattern": "label-colon",
+    "selectedTitle": "American 191: What Failed First",
+    "titleScore": 88,
     "titleCandidates": 23,
     "hookCandidates": 13,
     "topicScore": 84,
@@ -2101,7 +5413,7 @@
       "SourceQualityScore": 78,
       "ChannelFitScore": 94
     },
-    "selectionMode": null
+    "selectionMode": "EXPLOIT"
   },
   "summary": {
     "Channel": "Failure Reconstructed",
