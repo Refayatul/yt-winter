@@ -1,17 +1,62 @@
 {
-  "at": "2026-12-02T06:17:01.436Z",
-  "runId": "46822770104",
+  "at": "2026-12-02T07:07:27.560Z",
+  "runId": "46829584547",
   "rows": [
     {
       "channel": "failure-reconstructed",
-      "outcome": "UPLOADED",
-      "category": "SCHEDULED",
-      "scheduled": true,
-      "publication": "SCHEDULED",
-      "publishAt": "2026-12-02T18:00:00.000Z",
-      "reason": null,
-      "slug": "twa-800-1996",
-      "videoId": "qeDBpK7-14E",
+      "outcome": "NOT_DUE",
+      "category": "NOT_DUE",
+      "scheduled": false,
+      "publication": "NOT_SCHEDULED",
+      "publishAt": null,
+      "reason": "today's Short already exists (twa-800-1996)",
+      "slug": null,
+      "videoId": null,
+      "targetDay": null,
+      "trigger": {
+        "event": "schedule",
+        "correlationId": null
+      },
+      "stages": {
+        "RESEARCH": {
+          "status": "not-reached"
+        },
+        "SCRIPT": {
+          "status": "not-reached"
+        },
+        "ASSETS": {
+          "status": "not-reached"
+        },
+        "NARRATION": {
+          "status": "not-reached"
+        },
+        "RENDER": {
+          "status": "not-reached"
+        },
+        "QA": {
+          "status": "not-reached"
+        },
+        "UPLOAD": {
+          "status": "not-reached"
+        },
+        "SCHEDULE": {
+          "status": "not-reached"
+        },
+        "PUBLISH": {
+          "status": "not-reached"
+        }
+      }
+    },
+    {
+      "channel": "impossible-brief",
+      "outcome": "BLOCKED",
+      "category": "QUALITY_REJECTED",
+      "scheduled": false,
+      "publication": "NOT_SCHEDULED",
+      "publishAt": null,
+      "reason": "premium publication refused (see the premium publish log); nothing uploaded, legacy renderer not used",
+      "slug": null,
+      "videoId": null,
       "targetDay": "2026-12-02",
       "trigger": {
         "event": "schedule",
@@ -19,46 +64,31 @@
       },
       "stages": {
         "RESEARCH": {
-          "status": "done",
-          "detail": "growth queue selected twa-800-1996",
-          "at": "2026-12-02T06:14:29.110Z"
+          "status": "not-reached"
         },
         "SCRIPT": {
-          "status": "done",
-          "detail": "pre gate REVIEW 81",
-          "at": "2026-12-02T06:14:29.342Z"
+          "status": "not-reached"
         },
         "ASSETS": {
-          "status": "done",
-          "at": "2026-12-02T06:14:32.289Z"
+          "status": "not-reached"
         },
         "NARRATION": {
-          "status": "done",
-          "at": "2026-12-02T06:16:53.931Z"
+          "status": "not-reached"
         },
         "RENDER": {
-          "status": "done",
-          "at": "2026-12-02T06:16:53.932Z"
+          "status": "not-reached"
         },
         "QA": {
-          "status": "done",
-          "detail": "final gate PUBLISH 85",
-          "at": "2026-12-02T06:16:55.785Z"
+          "status": "not-reached"
         },
         "UPLOAD": {
-          "status": "done",
-          "detail": "qeDBpK7-14E",
-          "at": "2026-12-02T06:17:01.351Z"
+          "status": "not-reached"
         },
         "SCHEDULE": {
-          "status": "done",
-          "detail": "2026-12-02T18:00:00.000Z",
-          "at": "2026-12-02T06:17:01.351Z"
+          "status": "not-reached"
         },
         "PUBLISH": {
-          "status": "scheduled",
-          "detail": "YouTube makes it public at 2026-12-02T18:00:00.000Z",
-          "at": "2026-12-02T06:17:01.352Z"
+          "status": "not-reached"
         }
       }
     }
