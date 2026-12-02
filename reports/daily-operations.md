@@ -1,6 +1,6 @@
 # Daily operations report
 
-Generated: 2026-12-02T14:24:43.923Z
+Generated: 2026-12-02T16:50:09.759Z
 
 Missing API-only metrics are reported as `unavailable`, never as zero.
 
@@ -39,7 +39,7 @@ Missing API-only metrics are reported as `unavailable`, never as zero.
 | Publish time | unavailable |
 | Video ID | unavailable |
 | Analytics | measured |
-| Scheduler | pending-before-deadline |
+| Scheduler | sla-missed-or-channel-disabled |
 | Ready topic backlog | 468 |
 | Errors/review/blocks | 6 |
 | Analytics warehouse | through 2026-11-30 (lag 2 d) |
