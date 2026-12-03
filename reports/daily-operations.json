@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-02T16:51:05.673Z",
-  "date": "2026-12-02",
+  "generatedAt": "2026-12-03T06:54:39.193Z",
+  "date": "2026-12-03",
   "channels": [
     {
       "channel": "failure-reconstructed",
       "name": "Failure Reconstructed",
-      "date": "2026-12-02",
-      "todayTopic": "twa-800-1996",
-      "shortStatus": "scheduled",
+      "date": "2026-12-03",
+      "todayTopic": null,
+      "shortStatus": "due-not-produced",
       "longStatus": "due-not-produced",
-      "qualityScore": 85,
-      "qualityGate": "PUBLISH",
-      "youtubeStatus": "scheduled",
-      "publishTime": "2026-12-02T18:00:00.000Z",
-      "videoId": "qeDBpK7-14E",
+      "qualityScore": null,
+      "qualityGate": null,
+      "youtubeStatus": "not-uploaded",
+      "publishTime": null,
+      "videoId": null,
       "analyticsHealth": "measured",
-      "schedulerHealth": "healthy",
+      "schedulerHealth": "pending-before-deadline",
       "backlog": 337,
       "errors": 21,
       "inventory": {
         "channel": "failure-reconstructed",
         "channelName": "Failure Reconstructed",
-        "calculatedAt": "2026-12-02T16:51:05.718Z",
+        "calculatedAt": "2026-12-03T06:54:39.221Z",
         "qualifiedTopics": 388,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -811,15 +811,15 @@
       "scorecard": {
         "youtubeShorts": {
           "videosMeasured": 48,
-          "views": 25180,
-          "averageViewDuration": 19.04,
-          "averagePercentageViewed": 71.15,
-          "subscribersPer1000Views": 1.76,
+          "views": 25179,
+          "averageViewDuration": 18.83,
+          "averagePercentageViewed": 70.37,
+          "subscribersPer1000Views": 1.73,
           "ctr": 2.28,
-          "first30SecondsRetention": 0.36,
+          "first30SecondsRetention": 0.35,
           "viewedVsSwipedAway": null,
           "suggestedTrafficPercent": 0.01,
-          "browseTrafficPercent": 1.08,
+          "browseTrafficPercent": 1.07,
           "returningViewers": 6.69,
           "breakoutRate": 33.33
         },
@@ -840,34 +840,38 @@
       },
       "platform": {
         "queue": {
-          "depth": 1,
-          "oldestDate": "2026-12-02",
+          "depth": 2,
+          "oldestDate": "2026-12-03",
           "oldestAgeDays": 0
         },
         "analyticsFreshness": {
           "channel": "failure-reconstructed",
-          "lastSyncAt": "2026-12-02T09:11:39.803Z",
-          "newestDay": "2026-11-30",
+          "lastSyncAt": "2026-12-03T06:54:15.798Z",
+          "newestDay": "2026-12-01",
           "lagDays": 2,
-          "errors": []
+          "errors": [
+            {
+              "table": "video_daily",
+              "error": "analytics query failed: Internal error encountered."
+            }
+          ]
         },
         "ops24h": {
-          "publish.success": 1,
-          "publish.scheduled_verified": 1,
-          "growth.decision": 1,
-          "analytics.load": 1
+          "analytics.load": 1,
+          "publish.public": 1,
+          "analytics.partial": 1
         },
         "quota": {
-          "usedToday": 0,
+          "usedToday": 64,
           "budget": 9800,
-          "project": "channel:failure-reconstructed"
+          "project": "1012165386949"
         },
         "monetization": {
           "channel": "failure-reconstructed",
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
           "subscribers": 33,
-          "subscribersAt": "2026-12-02T14:02:48.606Z",
+          "subscribersAt": "2026-12-03T06:54:05.882Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {
@@ -884,7 +888,7 @@
       },
       "tiktok": {
         "mode": "SEND_TO_USER_INBOX",
-        "todayStatus": "NOT_SENT",
+        "todayStatus": "NO_TODAY_VIDEO",
         "sent": 10,
         "publicationStateAvailable": false,
         "backlog": 40,
@@ -899,7 +903,7 @@
     {
       "channel": "impossible-brief",
       "name": "ImpossibleBrief",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "todayTopic": null,
       "shortStatus": "due-not-produced",
       "longStatus": "due-not-produced",
@@ -909,13 +913,13 @@
       "publishTime": null,
       "videoId": null,
       "analyticsHealth": "measured",
-      "schedulerHealth": "sla-missed-or-channel-disabled",
+      "schedulerHealth": "pending-before-deadline",
       "backlog": 468,
       "errors": 6,
       "inventory": {
         "channel": "impossible-brief",
         "channelName": "ImpossibleBrief",
-        "calculatedAt": "2026-12-02T16:51:05.803Z",
+        "calculatedAt": "2026-12-03T06:54:39.272Z",
         "qualifiedTopics": 500,
         "validatedCandidates": 0,
         "researchBacklog": 0,
@@ -969,10 +973,10 @@
       },
       "scorecard": {
         "youtubeShorts": {
-          "videosMeasured": 25,
-          "views": 17628,
+          "videosMeasured": 26,
+          "views": 17714,
           "averageViewDuration": 21.64,
-          "averagePercentageViewed": 71.36,
+          "averagePercentageViewed": 71.26,
           "subscribersPer1000Views": 0.58,
           "ctr": null,
           "first30SecondsRetention": 0.46,
@@ -980,7 +984,7 @@
           "suggestedTrafficPercent": 0,
           "browseTrafficPercent": 1.03,
           "returningViewers": null,
-          "breakoutRate": 12
+          "breakoutRate": 11.54
         },
         "youtubeLong": {
           "videosMeasured": 0,
@@ -1000,22 +1004,21 @@
       "platform": {
         "queue": {
           "depth": 2,
-          "oldestDate": "2026-12-02",
+          "oldestDate": "2026-12-03",
           "oldestAgeDays": 0
         },
         "analyticsFreshness": {
           "channel": "impossible-brief",
-          "lastSyncAt": "2026-12-02T09:11:58.123Z",
-          "newestDay": "2026-11-30",
+          "lastSyncAt": "2026-12-03T06:54:33.887Z",
+          "newestDay": "2026-12-01",
           "lagDays": 2,
           "errors": []
         },
         "ops24h": {
-          "publish.public": 1,
-          "analytics.load": 1
+          "analytics.load": 2
         },
         "quota": {
-          "usedToday": 55,
+          "usedToday": 58,
           "budget": 9800,
           "project": "684098966511"
         },
@@ -1023,12 +1026,12 @@
           "channel": "impossible-brief",
           "estimate": true,
           "note": "Estimate from the YouTube Analytics API; YouTube decides eligibility.",
-          "subscribers": 14,
-          "subscribersAt": "2026-12-02T14:02:56.178Z",
+          "subscribers": 15,
+          "subscribersAt": "2026-12-03T06:54:25.702Z",
           "longWatchHours365": null,
           "shortsViews90": null,
           "percent": {
-            "subscribers": 1.4,
+            "subscribers": 1.5,
             "longWatchHours365": null,
             "shortsViews90": null
           },

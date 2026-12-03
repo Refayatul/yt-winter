@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-02T14:03:00.162Z",
-  "runId": "46897353690",
+  "at": "2026-12-03T06:54:39.320Z",
+  "runId": "47052969868",
   "rows": [
     {
       "channel": "failure-reconstructed",
-      "outcome": "NOT_DUE",
-      "category": "NOT_DUE",
+      "outcome": "BLOCKED",
+      "category": "QUALITY_REJECTED",
       "scheduled": false,
       "publication": "NOT_SCHEDULED",
       "publishAt": null,
-      "reason": "today's Short already exists (twa-800-1996)",
+      "reason": "premium publication refused (see the premium publish log); nothing uploaded, legacy renderer not used",
       "slug": null,
       "videoId": null,
-      "targetDay": null,
+      "targetDay": "2026-12-03",
       "trigger": {
         "event": "schedule",
         "correlationId": null
@@ -57,7 +57,7 @@
       "reason": "premium publication refused (see the premium publish log); nothing uploaded, legacy renderer not used",
       "slug": null,
       "videoId": null,
-      "targetDay": "2026-12-02",
+      "targetDay": "2026-12-03",
       "trigger": {
         "event": "schedule",
         "correlationId": null
