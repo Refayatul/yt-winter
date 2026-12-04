@@ -5,17 +5,6 @@
   "queue": [
     {
       "channel": "impossible-brief",
-      "format": "short",
-      "key": "impossible-brief:short",
-      "position": 2,
-      "renderLane": 0,
-      "uploadLane": 0,
-      "date": "2026-11-02",
-      "status": "missed",
-      "settledOn": "2026-11-03"
-    },
-    {
-      "channel": "impossible-brief",
       "format": "long",
       "key": "impossible-brief:long",
       "position": 4,
@@ -649,7 +638,8 @@
       "renderLane": 0,
       "uploadLane": 0,
       "date": "2026-12-03",
-      "status": "queued"
+      "status": "missed",
+      "settledOn": "2026-12-04"
     },
     {
       "channel": "impossible-brief",
@@ -659,6 +649,27 @@
       "renderLane": 0,
       "uploadLane": 0,
       "date": "2026-12-03",
+      "status": "expired",
+      "settledOn": "2026-12-04"
+    },
+    {
+      "channel": "impossible-brief",
+      "format": "short",
+      "key": "impossible-brief:short",
+      "position": 2,
+      "renderLane": 0,
+      "uploadLane": 0,
+      "date": "2026-12-04",
+      "status": "queued"
+    },
+    {
+      "channel": "impossible-brief",
+      "format": "long",
+      "key": "impossible-brief:long",
+      "position": 4,
+      "renderLane": 0,
+      "uploadLane": 0,
+      "date": "2026-12-04",
       "status": "queued"
     }
   ]

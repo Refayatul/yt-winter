@@ -5,17 +5,6 @@
   "queue": [
     {
       "channel": "failure-reconstructed",
-      "format": "short",
-      "key": "failure-reconstructed:short",
-      "position": 1,
-      "renderLane": 0,
-      "uploadLane": 0,
-      "date": "2026-11-03",
-      "status": "done",
-      "settledOn": "2026-11-04"
-    },
-    {
-      "channel": "failure-reconstructed",
       "format": "long",
       "key": "failure-reconstructed:long",
       "position": 1,
@@ -649,7 +638,8 @@
       "renderLane": 0,
       "uploadLane": 0,
       "date": "2026-12-03",
-      "status": "queued"
+      "status": "missed",
+      "settledOn": "2026-12-04"
     },
     {
       "channel": "failure-reconstructed",
@@ -659,6 +649,27 @@
       "renderLane": 0,
       "uploadLane": 0,
       "date": "2026-12-03",
+      "status": "expired",
+      "settledOn": "2026-12-04"
+    },
+    {
+      "channel": "failure-reconstructed",
+      "format": "short",
+      "key": "failure-reconstructed:short",
+      "position": 1,
+      "renderLane": 0,
+      "uploadLane": 0,
+      "date": "2026-12-04",
+      "status": "queued"
+    },
+    {
+      "channel": "failure-reconstructed",
+      "format": "long",
+      "key": "failure-reconstructed:long",
+      "position": 3,
+      "renderLane": 0,
+      "uploadLane": 0,
+      "date": "2026-12-04",
       "status": "queued"
     }
   ]
